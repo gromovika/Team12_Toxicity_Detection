@@ -1,0 +1,5 @@
+# Use the same virtual environment and sklearn version as the main project.
+vosk==0.3.44
+aiogram>=3.4,<4
+python-dotenv>=1,<2
+pyarrow>=15

@@ -1,0 +1,400 @@
+{
+  "sklearn_version": "1.8.0",
+  "dataset_sha256": "426e6bd2514fb974b68c3794da6862f5c67a34f32bdd41efeb5266a101048381",
+  "seed": 42,
+  "classes": [
+    "neutral",
+    "offensive",
+    "toxic"
+  ],
+  "models": {
+    "Naive Bayes": {
+      "origin": "trusted archived candidate, metadata matched",
+      "validation": {
+        "accuracy": 0.914853411143532,
+        "macro_f1": 0.6317256428760257
+      },
+      "test": {
+        "accuracy": 0.9152146727803251,
+        "macro_f1": 0.6442019128495923,
+        "classification_report": {
+          "neutral": {
+            "precision": 0.911655708308428,
+            "recall": 0.9985923331260026,
+            "f1-score": 0.9531457496836283,
+            "support": 30547.0
+          },
+          "offensive": {
+            "precision": 0.9606099110546379,
+            "recall": 0.49101537129248757,
+            "f1-score": 0.6498567335243552,
+            "support": 4619.0
+          },
+          "toxic": {
+            "precision": 0.9878048780487805,
+            "recall": 0.1978021978021978,
+            "f1-score": 0.3296032553407935,
+            "support": 819.0
+          },
+          "accuracy": 0.9152146727803251,
+          "macro avg": {
+            "precision": 0.9533568324706154,
+            "recall": 0.5624699674068959,
+            "f1-score": 0.6442019128495923,
+            "support": 35985.0
+          },
+          "weighted avg": {
+            "precision": 0.9196725384460435,
+            "recall": 0.9152146727803251,
+            "f1-score": 0.9000243583120439,
+            "support": 35985.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            30504,
+            41,
+            2
+          ],
+          [
+            2351,
+            2268,
+            0
+          ],
+          [
+            605,
+            52,
+            162
+          ]
+        ]
+      }
+    },
+    "Logistic Regression": {
+      "origin": "trusted archived candidate, metadata matched",
+      "validation": {
+        "accuracy": 0.9424204529665138,
+        "macro_f1": 0.8529413360594646
+      },
+      "test": {
+        "accuracy": 0.942920661386689,
+        "macro_f1": 0.8584523053445734,
+        "classification_report": {
+          "neutral": {
+            "precision": 0.9763926347684214,
+            "recall": 0.9599633351883982,
+            "f1-score": 0.9681082865632222,
+            "support": 30547.0
+          },
+          "offensive": {
+            "precision": 0.783625730994152,
+            "recall": 0.8413076423468283,
+            "f1-score": 0.8114428899561495,
+            "support": 4619.0
+          },
+          "toxic": {
+            "precision": 0.7260825780463243,
+            "recall": 0.8803418803418803,
+            "f1-score": 0.7958057395143487,
+            "support": 819.0
+          },
+          "accuracy": 0.942920661386689,
+          "macro avg": {
+            "precision": 0.8287003146029659,
+            "recall": 0.8938709526257022,
+            "f1-score": 0.8584523053445734,
+            "support": 35985.0
+          },
+          "weighted avg": {
+            "precision": 0.9459523328373738,
+            "recall": 0.942920661386689,
+            "f1-score": 0.9440773499796152,
+            "support": 35985.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            29324,
+            1027,
+            196
+          ],
+          [
+            657,
+            3886,
+            76
+          ],
+          [
+            52,
+            46,
+            721
+          ]
+        ]
+      }
+    }
+  },
+  "ensemble": {
+    "weights": {
+      "Naive Bayes": 0.35,
+      "Logistic Regression": 0.65
+    },
+    "selection": "validation macro-F1, tie accuracy then closeness to equal, 19 positive pairs step .05",
+    "validation": {
+      "accuracy": 0.9544254550507155,
+      "macro_f1": 0.8816263622759642
+    },
+    "test": {
+      "accuracy": 0.9549256634708907,
+      "macro_f1": 0.8809737467806608,
+      "classification_report": {
+        "neutral": {
+          "precision": 0.9651047179191122,
+          "recall": 0.985072183847841,
+          "f1-score": 0.9749862294657032,
+          "support": 30547.0
+        },
+        "offensive": {
+          "precision": 0.8979031452820769,
+          "recall": 0.7787399870101753,
+          "f1-score": 0.8340869565217391,
+          "support": 4619.0
+        },
+        "toxic": {
+          "precision": 0.84375,
+          "recall": 0.8241758241758241,
+          "f1-score": 0.8338480543545398,
+          "support": 819.0
+        },
+        "accuracy": 0.9549256634708907,
+        "macro avg": {
+          "precision": 0.902252621067063,
+          "recall": 0.8626626650112801,
+          "f1-score": 0.8809737467806608,
+          "support": 35985.0
+        },
+        "weighted avg": {
+          "precision": 0.9537168180167579,
+          "recall": 0.9549256634708907,
+          "f1-score": 0.9536883023531783,
+          "support": 35985.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          30091,
+          375,
+          81
+        ],
+        [
+          978,
+          3597,
+          44
+        ],
+        [
+          110,
+          34,
+          675
+        ]
+      ]
+    }
+  },
+  "uniform_ensemble": {
+    "validation": {
+      "accuracy": 0.9506461025427262,
+      "macro_f1": 0.8626734940379402
+    },
+    "test": {
+      "accuracy": 0.9494233708489649,
+      "macro_f1": 0.8552903845563392,
+      "classification_report": {
+        "neutral": {
+          "precision": 0.9520922342297059,
+          "recall": 0.9921432546567585,
+          "f1-score": 0.9717052213084532,
+          "support": 30547.0
+        },
+        "offensive": {
+          "precision": 0.933049645390071,
+          "recall": 0.7120588872050228,
+          "f1-score": 0.8077111984282908,
+          "support": 4619.0
+        },
+        "toxic": {
+          "precision": 0.9060509554140127,
+          "recall": 0.6947496947496947,
+          "f1-score": 0.7864547339322737,
+          "support": 819.0
+        },
+        "accuracy": 0.9494233708489649,
+        "macro avg": {
+          "precision": 0.9303976116779299,
+          "recall": 0.7996506122038253,
+          "f1-score": 0.8552903845563392,
+          "support": 35985.0
+        },
+        "weighted avg": {
+          "precision": 0.9486000701279877,
+          "recall": 0.9494233708489649,
+          "f1-score": 0.9464389008737009,
+          "support": 35985.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          30307,
+          203,
+          37
+        ],
+        [
+          1308,
+          3289,
+          22
+        ],
+        [
+          217,
+          33,
+          569
+        ]
+      ]
+    }
+  },
+  "test_scope": "Existing fixed ok.ru benchmark, not a new independent holdout or Telegram test.",
+  "review_policy": {
+    "target_accepted_accuracy": 0.97,
+    "validation_grid": [
+      {
+        "threshold": 0.35,
+        "coverage": 0.9999166319299708,
+        "accepted_count": 35982,
+        "review_count": 3,
+        "accepted_accuracy": 0.9544772386193097,
+        "accepted_wrong": 1638,
+        "accepted_threat_as_neutral": 97
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.9987772683062387,
+        "accepted_count": 35941,
+        "review_count": 44,
+        "accepted_accuracy": 0.9550930691967391,
+        "accepted_wrong": 1614,
+        "accepted_threat_as_neutral": 91
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.9963318049187161,
+        "accepted_count": 35853,
+        "review_count": 132,
+        "accepted_accuracy": 0.9560706217052967,
+        "accepted_wrong": 1575,
+        "accepted_threat_as_neutral": 88
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.9870223704321245,
+        "accepted_count": 35518,
+        "review_count": 467,
+        "accepted_accuracy": 0.9603299735345459,
+        "accepted_wrong": 1409,
+        "accepted_threat_as_neutral": 70
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9647908850910102,
+        "accepted_count": 34718,
+        "review_count": 1267,
+        "accepted_accuracy": 0.9681721297309753,
+        "accepted_wrong": 1105,
+        "accepted_threat_as_neutral": 51
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.9396970960122273,
+        "accepted_count": 33815,
+        "review_count": 2170,
+        "accepted_accuracy": 0.9741830548573118,
+        "accepted_wrong": 873,
+        "accepted_threat_as_neutral": 36
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.9080450187578157,
+        "accepted_count": 32676,
+        "review_count": 3309,
+        "accepted_accuracy": 0.9801995348267842,
+        "accepted_wrong": 647,
+        "accepted_threat_as_neutral": 29
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.8710573850215367,
+        "accepted_count": 31345,
+        "review_count": 4640,
+        "accepted_accuracy": 0.9836975594193651,
+        "accepted_wrong": 511,
+        "accepted_threat_as_neutral": 20
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.8246213700152841,
+        "accepted_count": 29674,
+        "review_count": 6311,
+        "accepted_accuracy": 0.9872278762553077,
+        "accepted_wrong": 379,
+        "accepted_threat_as_neutral": 18
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.7589273308322912,
+        "accepted_count": 27310,
+        "review_count": 8675,
+        "accepted_accuracy": 0.990443061149762,
+        "accepted_wrong": 261,
+        "accepted_threat_as_neutral": 14
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.6528553563984993,
+        "accepted_count": 23493,
+        "review_count": 12492,
+        "accepted_accuracy": 0.9944238709402801,
+        "accepted_wrong": 131,
+        "accepted_threat_as_neutral": 6
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.5038488258996804,
+        "accepted_count": 18131,
+        "review_count": 17854,
+        "accepted_accuracy": 0.9971871380508521,
+        "accepted_wrong": 51,
+        "accepted_threat_as_neutral": 1
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.2846463804362929,
+        "accepted_count": 10243,
+        "review_count": 25742,
+        "accepted_accuracy": 0.9992189788148004,
+        "accepted_wrong": 8,
+        "accepted_threat_as_neutral": 0
+      }
+    ],
+    "selected": {
+      "threshold": 0.6,
+      "coverage": 0.9396970960122273,
+      "accepted_count": 33815,
+      "review_count": 2170,
+      "accepted_accuracy": 0.9741830548573118,
+      "accepted_wrong": 873,
+      "accepted_threat_as_neutral": 36
+    },
+    "test": {
+      "threshold": 0.6,
+      "coverage": 0.9401973044324023,
+      "accepted_count": 33833,
+      "review_count": 2152,
+      "accepted_accuracy": 0.9739603345845772,
+      "accepted_wrong": 881,
+      "accepted_threat_as_neutral": 45
+    }
+  }
+}

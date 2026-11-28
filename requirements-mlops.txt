@@ -8,3 +8,7 @@ mlflow>=3.0,<4.0
 nbformat>=5,<6
 nbclient>=0.10,<1
 pytest>=8,<10
+
+httpx2==2.16.2
+ipykernel==7.4.0
+prometheus-client==0.26.0

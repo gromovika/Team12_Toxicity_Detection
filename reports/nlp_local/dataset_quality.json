@@ -1,0 +1,83 @@
+{
+  "source": "Toxic Russian Comments (ok.ru)",
+  "dataset_sha256": "426e6bd2514fb974b68c3794da6862f5c67a34f32bdd41efeb5266a101048381",
+  "source_rows": 248290,
+  "source_labels": {
+    "INSULT": 28567,
+    "NORMAL": 203685,
+    "INSULT,THREAT": 6317,
+    "INSULT,OBSCENITY": 1766,
+    "OBSCENITY": 2245,
+    "THREAT": 5460,
+    "OBSCENITY,THREAT": 74,
+    "INSULT,OBSCENITY,THREAT": 176
+  },
+  "multilabel_rows": 8333,
+  "invalid_label_or_format_rows": 0,
+  "empty_text_rows": 0,
+  "invalid_utf8_rows": 0,
+  "parser_excluded_rows": 8333,
+  "parsed_single_label_rows": 239957,
+  "empty_after_normalization": 0,
+  "conflicting_rows": 2,
+  "duplicate_rows_after_conflicts": 55,
+  "clean_unique_rows": 239900,
+  "split": {
+    "train": 167930,
+    "validation": 35985,
+    "test": 35985
+  },
+  "class_counts": {
+    "neutral": 203647,
+    "offensive": 30796,
+    "toxic": 5457
+  },
+  "length_chars": {
+    "min": 2.0,
+    "median": 47.0,
+    "p90": 168.0,
+    "p99": 516.0,
+    "max": 998.0
+  },
+  "flag_denominator": 248290,
+  "flags": {
+    "url": {
+      "count": 1578,
+      "share": 0.00635547142454388
+    },
+    "mention": {
+      "count": 0,
+      "share": 0.0
+    },
+    "replacement_char": {
+      "count": 0,
+      "share": 0.0
+    },
+    "no_letters": {
+      "count": 0,
+      "share": 0.0
+    },
+    "repeated_punctuation": {
+      "count": 45765,
+      "share": 0.18432075395706635
+    },
+    "emoji_like": {
+      "count": 21929,
+      "share": 0.08832010954931734
+    },
+    "mixed_scripts": {
+      "count": 11668,
+      "share": 0.04699343509605703
+    },
+    "negation": {
+      "count": 64226,
+      "share": 0.2586733255467397
+    }
+  },
+  "format_noise_proxy": {
+    "count": 71569,
+    "share": 0.28824761367755447,
+    "unflagged_share": 0.7117523863224455,
+    "definition": "At least one of URL, mention, replacement char, no letters, repeated punctuation, emoji-like symbol, mixed scripts. Not an annotation error."
+  }
+}

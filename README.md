@@ -92,3 +92,11 @@ curl -X POST http://127.0.0.1:18000/predict -H 'Content-Type: application/json' 
 | Громова Виктория | Отчёт и презентация |
 
 **Данные и секреты:** исходный датасет и локальные секреты не хранятся в репозитории. Подробнее — [безопасность данных](docs/DATA_SECURITY_RU.md).
+
+## Классификация текстовых и голосовых сообщений
+
+- [Итоговый отчёт по NLP](docs/NLP_FINAL_REPORT_RU.md)
+- [Анализ качества данных](notebooks/03_dataset_quality.ipynb)
+- [Взвешенный ансамбль](notebooks/04_weighted_ensemble.ipynb)
+- [Анализ ошибок](notebooks/05_error_analysis.ipynb)
+- [Голосовые сообщения Telegram](README_TELEGRAM_VOICE_RU.md)

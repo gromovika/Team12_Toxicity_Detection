@@ -1,0 +1,193 @@
+{
+  "source": "https://huggingface.co/datasets/r9zhenka/telegram-post-comments_data",
+  "scope": "20 selected fully visible comments in public train preview; convenience sample, not random; provisional assistant annotation before inference; no human verification; dates not provided by source; one toxic example; not representative. No original texts exported.",
+  "n": 20,
+  "excluded_exact_overlap": 0,
+  "model": "baseline Logistic Regression",
+  "runtime_sklearn": "1.8.0",
+  "serialization_warnings": [
+    "Trying to unpickle estimator LogisticRegression from version 1.9.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator Pipeline from version 1.9.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator TfidfTransformer from version 1.9.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator TfidfVectorizer from version 1.9.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ],
+  "accuracy": 0.85,
+  "macro_f1": 0.5655172413793104,
+  "class_order": [
+    "neutral",
+    "offensive",
+    "toxic"
+  ],
+  "confusion_matrix": [
+    [
+      13,
+      0,
+      0
+    ],
+    [
+      2,
+      4,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "classification_report": {
+    "neutral": {
+      "precision": 0.8125,
+      "recall": 1.0,
+      "f1-score": 0.896551724137931,
+      "support": 13.0
+    },
+    "offensive": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 6.0
+    },
+    "toxic": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "accuracy": 0.85,
+    "macro avg": {
+      "precision": 0.6041666666666666,
+      "recall": 0.5555555555555555,
+      "f1-score": 0.5655172413793104,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 0.828125,
+      "recall": 0.85,
+      "f1-score": 0.8227586206896552,
+      "support": 20.0
+    }
+  },
+  "rows": [
+    {
+      "preview_line": 99,
+      "normalized_text_sha256": "a61127e7fc0d173c3ef3884c7df01766baf8aa1e8dd04b54fac85f24041f550e",
+      "provisional_label": "offensive",
+      "prediction": "offensive"
+    },
+    {
+      "preview_line": 102,
+      "normalized_text_sha256": "bb3805bbd683e3cd3fba2d4252e10782930f0a897f2a7da0c7aa721b89846bee",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 109,
+      "normalized_text_sha256": "c0b6254e88d65fc2f4b77a9e53883c85aadf4759d58fc6e39ed571b3b071c514",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 111,
+      "normalized_text_sha256": "b766a6dd00faa6d432f5a85b127289645fdd3a73057fb5f427d91b98eafb6a49",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 114,
+      "normalized_text_sha256": "58619bfb7e5aad39c99bb7dff86f85f27f97485317101fff0166a716344ad40e",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 118,
+      "normalized_text_sha256": "23f29c1255b1135d6abdca6d0ed40f3a321e2e683e1bea62ca7169d55cf958d1",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 119,
+      "normalized_text_sha256": "80c27075741cd9885bef84a77d21be6a9092156e0bbf96df79d22ff9bc0f1502",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 122,
+      "normalized_text_sha256": "c409a9676c11cdb7ec536910252c79645931f608fb108f347a4b65ef736ff71e",
+      "provisional_label": "offensive",
+      "prediction": "offensive"
+    },
+    {
+      "preview_line": 125,
+      "normalized_text_sha256": "81aa0d0f8fcb5cd72c0cd3aac135a2dcaceeb4a5da7458823b7f95568e8f4fdf",
+      "provisional_label": "toxic",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 126,
+      "normalized_text_sha256": "981c24e64de455b7f2512a65879a9cccd344eeded13319539368e3eac1411b56",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 130,
+      "normalized_text_sha256": "fe5bb2141285f4c1895290a382b50a5cfb5ff58d1766958b7946e1e1c3a111c4",
+      "provisional_label": "offensive",
+      "prediction": "offensive"
+    },
+    {
+      "preview_line": 132,
+      "normalized_text_sha256": "7fc27eefb43f6fd9f8c77b0fba7e2908f18d294db3933d97da583b9a904933bc",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 133,
+      "normalized_text_sha256": "14fe6e353d23e360562f4ffe26f67e490cf5ba409869568dbf2845b06c985a66",
+      "provisional_label": "offensive",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 134,
+      "normalized_text_sha256": "37ce5aaa4079e2b31f3ae233578fd71543d3795067cebb51b6ca91fa69a01f4a",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 141,
+      "normalized_text_sha256": "207d7260689375ef28e9530320b8127074e61f4ff9c3cc66c96b1b6ff8b0081d",
+      "provisional_label": "offensive",
+      "prediction": "offensive"
+    },
+    {
+      "preview_line": 142,
+      "normalized_text_sha256": "ebc88b8f2388d971a14c3b38556c4e3588431c49bd4550377b093e6b309fb4be",
+      "provisional_label": "offensive",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 143,
+      "normalized_text_sha256": "cbbd7fb6d60c1beff837ac2947397d7cd30c31cfdf83dd04351a832ba500b8c1",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 144,
+      "normalized_text_sha256": "fc8ba9ab088207ec95e5def2ce0d385223fe35e2e60c9a697d5d0a8274f9d0ae",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 146,
+      "normalized_text_sha256": "1d5619dfe8ec3565ff86f182a73858a3afc4539bcf3a8a9a5bc04c0db2ce99a9",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    },
+    {
+      "preview_line": 151,
+      "normalized_text_sha256": "66134edec19cc71e06042a55fc0aed82acb93c66fd763bc9405d7982ac0d4692",
+      "provisional_label": "neutral",
+      "prediction": "neutral"
+    }
+  ]
+}
