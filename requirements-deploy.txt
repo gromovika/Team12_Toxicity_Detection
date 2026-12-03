@@ -3,6 +3,7 @@ fastapi>=0.110,<1
 uvicorn>=0.29,<1
 pydantic>=2,<3
 aiogram>=3.7,<4
+aiohttp-socks>=0.10,<1
 scikit-learn==1.9.1
 joblib>=1.4,<2
 python-dotenv>=1,<2
