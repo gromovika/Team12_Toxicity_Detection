@@ -86,10 +86,10 @@ curl -X POST http://127.0.0.1:18000/predict -H 'Content-Type: application/json' 
 
 | Участник | Зона ответственности |
 |---|---|
-| Баженов Егор | Архитектура и сервис |
-| Марина Полина | Эксперименты и данные |
-| Александр Филипов | Тестирование и деплой |
-| Громова Виктория | Отчёт и презентация |
+| Баженов Егор | Архитектура и сервис | `app/` — FastAPI-сервис: `main.py` (маршруты `/predict`, `/voice`, `/metrics`), `voice_api.py` (приём аудио), `voice_audio.py` (FFmpeg → Vosk), `model_service.py`, `db.py`, `metrics.py`, `config.py`; `compose.yaml`, `Dockerfile`, `monitoring/` (Prometheus, Grafana, алерты) |
+| Марина Полина | Эксперименты и данные | `mlops/data.py` (аудит датасета, разбиение 70/15/15), `mlops/train.py` (обучение, MLflow), `nlp_extension/` — `study.py` (метрики, выбор модели), `classical.py` (NB, LR, ансамбль), `deep_model.py` (TextCNN), `transformer_model.py` (RuBERT-tiny2), `training.py`, `compare_all.py`; `notebooks/03–07`; `scripts/run_study.py`, `scripts/verify_rubert.py`, `scripts/audit_voice.py` |
+| Александр Филипов | Тестирование и деплой | `tests/` (10 модулей), `app/tests/test_api.py`, `scripts/local_validate.sh` (setup/infra/tests/mlflow/train/compare), `scripts/check_tests_mac.py`, `scripts/check_telegram_ogg.py`; CI `.github/workflows/ci.yml`, деплой `Dockerfile` + `compose.yaml` + `app/.env.example` |
+| Громова Виктория | Отчёт и презентация | `docs/` — вся проектная документация (NLP_FINAL_REPORT_RU, VOICE_AUDIT_RU, EXPERIMENTS_RU, TELEGRAM_MANUAL_TEST_REPORT_RU, DATA_CARD_RU, DATA_SECURITY_RU, API_CONTRACT_RU, TEST_PLAN_RU, DEPLOYMENT_STRATEGY_RU и др.), README-файлы, блоки `team12-*`, презентация, координация работы команды и контроль качества |
 
 **Данные и секреты:** исходный датасет и локальные секреты не хранятся в репозитории. Подробнее — [безопасность данных](docs/DATA_SECURITY_RU.md).
 
