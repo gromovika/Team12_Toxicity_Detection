@@ -23,6 +23,7 @@ from pydantic import BaseModel, Field, field_validator
 from config import load_settings
 from db import PSYCOPG2_URL_PREFIX, Database
 from model_service import ModelService
+from nlp_backend import select_backend
 from metrics import PREDICTIONS, INFERENCE_LATENCY, HTTP_REQUESTS, HTTP_LATENCY
 
 # Настройки
@@ -36,7 +37,7 @@ logging.basicConfig(
 log = logging.getLogger("app")
 
 # Общий для эндпоинтов и бота объект модели, загружается один раз при старте
-service = ModelService(settings.model_path, settings.metadata_path)
+settings, service = select_backend(settings, ModelService)
 
 # БД создаётся в lifespan: либо по DB_URL, либо встроенный PostgreSQL (pgserver)
 db: Database | None = None

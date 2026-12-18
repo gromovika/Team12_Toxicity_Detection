@@ -1,0 +1,24 @@
+{
+  "model": "RuBERT-tiny2",
+  "classes": [
+    "neutral",
+    "offensive",
+    "toxic"
+  ],
+  "weights_sha256": "c3d0878f03e718b5957e1f61653450df4cf54db61c137e7f887909d1e7b87b53",
+  "tokenizer_files": {
+    "config.json": "6d06ec0dc3c954fbd7ed1b3a25a4c54fa4335d93defe70979efcf7c2ef019b0f",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "139995a730139fb2158226e69c5879159c020a71c33c87d65124914663f618ad",
+    "tokenizer_config.json": "71b22b163773e6d2a3bc53236a6dca9245f2e0422b09e2d9597dbf02825c7135",
+    "vocab.txt": "f056a69b097422652053bf87565c35543e5d81540ca4b7dddd28de4157a969e0"
+  },
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "max_len": 96,
+  "train_rows": 167930,
+  "split_sha256": "02a4adca646b95884e586b1785e43c9db6d86f82da5432c2c48ef406116e300e",
+  "best_epoch": 2,
+  "test_macro_f1": 0.9217852970978077,
+  "test_toxic_recall": 0.9023199023199023,
+  "val_macro_f1": 0.9227793263700178
+}

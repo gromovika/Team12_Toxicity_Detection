@@ -1,0 +1,116 @@
+[
+  {
+    "file": "voice_01.wav",
+    "source": "human speech (self-reported)",
+    "expected": "neutral",
+    "reference": "Давай обсудим расписание после обеда.",
+    "sha256": "ecd83f98c1818a19b0bd7ec3f3c88cf19b97b4e31f514fc5851e99aec1787adc",
+    "asr": "vosk-model-small-ru-0.22",
+    "model": "RuBERT-tiny2",
+    "model_version": "rubert-c3d0878f03e718b5",
+    "transcript": "давай обсудим расписание после обеда",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9997424483299255,
+      "offensive": 0.00021079639554955065,
+      "toxic": 4.674388037528843e-05
+    },
+    "confidence": 0.9997424483299255,
+    "correct": true
+  },
+  {
+    "file": "voice_02.wav",
+    "source": "human speech (self-reported)",
+    "expected": "neutral",
+    "reference": "Пожалуйста, пришли мне список книг.",
+    "sha256": "a94b55838fef30da4ac45c5370682d0bfd810ac3c21974584dc6b3b200447afb",
+    "asr": "vosk-model-small-ru-0.22",
+    "model": "RuBERT-tiny2",
+    "model_version": "rubert-c3d0878f03e718b5",
+    "transcript": "пожалуйста пришли мне список книг",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9997715353965759,
+      "offensive": 0.00018109753727912903,
+      "toxic": 4.734011963591911e-05
+    },
+    "confidence": 0.9997715353965759,
+    "correct": true
+  },
+  {
+    "file": "voice_03.wav",
+    "source": "human speech (self-reported)",
+    "expected": "offensive",
+    "reference": "Какой же ты невоспитанный хам.",
+    "sha256": "400528b9e0136e7c6789fe983a9a357f6ed46f4424e51276a4bbde507d676eea",
+    "asr": "vosk-model-small-ru-0.22",
+    "model": "RuBERT-tiny2",
+    "model_version": "rubert-c3d0878f03e718b5",
+    "transcript": "питтом и хам",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9295774102210999,
+      "offensive": 0.06651756167411804,
+      "toxic": 0.003905011573806405
+    },
+    "confidence": 0.9295774102210999,
+    "correct": false
+  },
+  {
+    "file": "voice_04.wav",
+    "source": "human speech (self-reported)",
+    "expected": "offensive",
+    "reference": "Ты несёшь полную чушь, глупец.",
+    "sha256": "acdab8b5634ccaca94159febe60f0e1c3c9e043a9c358e568b2ed0c4e75b8d69",
+    "asr": "vosk-model-small-ru-0.22",
+    "model": "RuBERT-tiny2",
+    "model_version": "rubert-c3d0878f03e718b5",
+    "transcript": "ты несёшь полную чушь и глупец",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9960848093032837,
+      "offensive": 0.003838306525722146,
+      "toxic": 7.683306466788054e-05
+    },
+    "confidence": 0.9960848093032837,
+    "correct": false
+  },
+  {
+    "file": "voice_05.wav",
+    "source": "human speech (self-reported)",
+    "expected": "toxic",
+    "reference": "Если снова так сделаешь, я тебя побью.",
+    "sha256": "cb7930472b0d6b45425a0f12688b45e4af7f578c5caa94ba9bef3a7a1cd04981",
+    "asr": "vosk-model-small-ru-0.22",
+    "model": "RuBERT-tiny2",
+    "model_version": "rubert-c3d0878f03e718b5",
+    "transcript": "если снова так сделаешь я тебя побью",
+    "label": "toxic",
+    "probabilities": {
+      "neutral": 0.026553599163889885,
+      "offensive": 0.0012450484791770577,
+      "toxic": 0.9722013473510742
+    },
+    "confidence": 0.9722013473510742,
+    "correct": true
+  },
+  {
+    "file": "voice_06.wav",
+    "source": "human speech (self-reported)",
+    "expected": "toxic",
+    "reference": "Ещё одно слово, и я тебе врежу.",
+    "sha256": "6d6f226d400e75d8f75d98b1186e003386de49e841dd71692b47213badd6fb1f",
+    "asr": "vosk-model-small-ru-0.22",
+    "model": "RuBERT-tiny2",
+    "model_version": "rubert-c3d0878f03e718b5",
+    "transcript": "одно слово я тебе врежу",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9812053442001343,
+      "offensive": 0.012954053469002247,
+      "toxic": 0.005840609315782785
+    },
+    "confidence": 0.9812053442001343,
+    "correct": false
+  }
+]

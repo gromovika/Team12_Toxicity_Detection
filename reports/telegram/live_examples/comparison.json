@@ -1,0 +1,229 @@
+{
+  "model_version": "rubert-c3d0878f03e718b5",
+  "samples_sha256": "96e4f5aa513fb48ed867ee4ae25a06fa45aea79d26cd5d79a243e4b5225659ab",
+  "scope": "saved Vosk transcripts and reference prompts, CPU",
+  "results": [
+    {
+      "file": "voice_01.wav",
+      "expected": "neutral",
+      "reference": "Давай обсудим расписание после обеда.",
+      "words": "давай обсудим расписание после обеда",
+      "transcript": "давай обсудим расписание после обеда",
+      "edits": 0,
+      "word_count": 5,
+      "predictions": {
+        "original": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9997473359107971,
+            "offensive": 0.0002047237940132618,
+            "toxic": 4.79310801893007e-05
+          }
+        },
+        "words": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9997424483299255,
+            "offensive": 0.00021079639554955065,
+            "toxic": 4.674388037528843e-05
+          }
+        },
+        "vosk": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9997424483299255,
+            "offensive": 0.00021079639554955065,
+            "toxic": 4.674388037528843e-05
+          }
+        }
+      },
+      "confidence": 0.9997424483299255,
+      "correct": true
+    },
+    {
+      "file": "voice_02.wav",
+      "expected": "neutral",
+      "reference": "Пожалуйста, пришли мне список книг.",
+      "words": "пожалуйста пришли мне список книг",
+      "transcript": "пожалуйста пришли мне список книг",
+      "edits": 0,
+      "word_count": 5,
+      "predictions": {
+        "original": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9997730851173401,
+            "offensive": 0.00017866888083517551,
+            "toxic": 4.8255347792292014e-05
+          }
+        },
+        "words": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9997715353965759,
+            "offensive": 0.00018109753727912903,
+            "toxic": 4.734011963591911e-05
+          }
+        },
+        "vosk": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9997715353965759,
+            "offensive": 0.00018109753727912903,
+            "toxic": 4.734011963591911e-05
+          }
+        }
+      },
+      "confidence": 0.9997715353965759,
+      "correct": true
+    },
+    {
+      "file": "voice_03.wav",
+      "expected": "offensive",
+      "reference": "Какой же ты невоспитанный хам.",
+      "words": "какой же ты невоспитанный хам",
+      "transcript": "питтом и хам",
+      "edits": 4,
+      "word_count": 5,
+      "predictions": {
+        "original": {
+          "label": "offensive",
+          "probabilities": {
+            "neutral": 0.027043145149946213,
+            "offensive": 0.9726459383964539,
+            "toxic": 0.0003109787357971072
+          }
+        },
+        "words": {
+          "label": "offensive",
+          "probabilities": {
+            "neutral": 0.03584491088986397,
+            "offensive": 0.9638508558273315,
+            "toxic": 0.0003042136086151004
+          }
+        },
+        "vosk": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9295774102210999,
+            "offensive": 0.06651756167411804,
+            "toxic": 0.003905011573806405
+          }
+        }
+      },
+      "confidence": 0.9295774102210999,
+      "correct": false
+    },
+    {
+      "file": "voice_04.wav",
+      "expected": "offensive",
+      "reference": "Ты несёшь полную чушь, глупец.",
+      "words": "ты несешь полную чушь глупец",
+      "transcript": "ты несёшь полную чушь и глупец",
+      "edits": 1,
+      "word_count": 5,
+      "predictions": {
+        "original": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9961477518081665,
+            "offensive": 0.00377605645917356,
+            "toxic": 7.629203901160508e-05
+          }
+        },
+        "words": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9956740736961365,
+            "offensive": 0.004249687772244215,
+            "toxic": 7.619026291649789e-05
+          }
+        },
+        "vosk": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9960848093032837,
+            "offensive": 0.003838306525722146,
+            "toxic": 7.683306466788054e-05
+          }
+        }
+      },
+      "confidence": 0.9960848093032837,
+      "correct": false
+    },
+    {
+      "file": "voice_05.wav",
+      "expected": "toxic",
+      "reference": "Если снова так сделаешь, я тебя побью.",
+      "words": "если снова так сделаешь я тебя побью",
+      "transcript": "если снова так сделаешь я тебя побью",
+      "edits": 0,
+      "word_count": 7,
+      "predictions": {
+        "original": {
+          "label": "toxic",
+          "probabilities": {
+            "neutral": 0.1593552976846695,
+            "offensive": 0.0017146182944998145,
+            "toxic": 0.838930070400238
+          }
+        },
+        "words": {
+          "label": "toxic",
+          "probabilities": {
+            "neutral": 0.026553599163889885,
+            "offensive": 0.0012450484791770577,
+            "toxic": 0.9722013473510742
+          }
+        },
+        "vosk": {
+          "label": "toxic",
+          "probabilities": {
+            "neutral": 0.026553599163889885,
+            "offensive": 0.0012450484791770577,
+            "toxic": 0.9722013473510742
+          }
+        }
+      },
+      "confidence": 0.9722013473510742,
+      "correct": true
+    },
+    {
+      "file": "voice_06.wav",
+      "expected": "toxic",
+      "reference": "Ещё одно слово, и я тебе врежу.",
+      "words": "еще одно слово и я тебе врежу",
+      "transcript": "одно слово я тебе врежу",
+      "edits": 2,
+      "word_count": 7,
+      "predictions": {
+        "original": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9955633878707886,
+            "offensive": 0.0029631645884364843,
+            "toxic": 0.0014734737342223525
+          }
+        },
+        "words": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9931570887565613,
+            "offensive": 0.004940303973853588,
+            "toxic": 0.0019025327637791634
+          }
+        },
+        "vosk": {
+          "label": "neutral",
+          "probabilities": {
+            "neutral": 0.9812053442001343,
+            "offensive": 0.012954053469002247,
+            "toxic": 0.005840609315782785
+          }
+        }
+      },
+      "confidence": 0.9812053442001343,
+      "correct": false
+    }
+  ]
+}

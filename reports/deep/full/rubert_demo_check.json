@@ -1,0 +1,40 @@
+{
+  "scope": "Local FastAPI, temporary PostgreSQL, Vosk, simulated Telegram transport",
+  "model_info": {
+    "model": "RuBERT-tiny2",
+    "classes": [
+      "neutral",
+      "offensive",
+      "toxic"
+    ],
+    "test_macro_f1": 0.9217852970978077,
+    "test_toxic_recall": 0.9023199023199023,
+    "train_rows": 167930,
+    "metadata_loaded": true
+  },
+  "version": "rubert-c3d0878f03e718b5",
+  "live_telegram": false,
+  "weights_sha256": "c3d0878f03e718b5957e1f61653450df4cf54db61c137e7f887909d1e7b87b53",
+  "source": "Milena_01.wav",
+  "sample_sha256": "9e6ee5a36ae2200517089b2e5a166bcfd335218fac014a920d68710c0e8f331b",
+  "wav": {
+    "transcript": "привет встречаемся завтра в шесть часов",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9997872710227966,
+      "offensive": 0.00015966194041538984,
+      "toxic": 5.3016727179056033e-05
+    }
+  },
+  "ogg": {
+    "transcript": "привет встречаемся завтра в шесть часов",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9997872710227966,
+      "offensive": 0.00015966194041538984,
+      "toxic": 5.3016727179056033e-05
+    }
+  },
+  "predict_match": true,
+  "database_version_verified": true
+}

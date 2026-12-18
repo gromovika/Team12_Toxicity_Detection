@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка голоса · RuBERT</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f3f5fc;color:#18203b;font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:760px;margin:auto;padding:36px 18px}
+header,nav,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;color:#43507a}header strong{letter-spacing:.08em;font-size:13px}h1{font-size:clamp(24px,5vw,36px);line-height:1.2;letter-spacing:-.03em;margin:20px 0 12px}
+section{padding:clamp(18px,4vw,32px);background:white;border:1px solid #dfe4f2;border-radius:20px;margin-top:18px}button,.pick{border:0;background:#e8edfb;color:#2b3c70;font:inherit;font-weight:600;cursor:pointer;padding:12px 18px;border-radius:12px}button:disabled,.pick:has(:disabled){opacity:.42;cursor:default}
+.primary{color:white;background:#374bc3}.recording{background:#a71e45;color:white}nav{gap:7px;margin-top:24px}nav button{flex:1;padding:10px 0;border:2px solid transparent}nav .done{background:#ceefe7;color:#125b50}nav [aria-current=true]{border-color:#374bc3}p{margin:10px 0}small,#hint{color:#566181}audio{display:block;width:100%;margin:16px 0}audio[hidden],[hidden]{display:none}
+#result{color:#133e56;white-space:pre-line;background:#eff8ff;padding:14px;border-radius:10px;margin-top:18px}
+code{display:block;padding:14px;overflow-wrap:anywhere;background:#18203b;color:#e0e6ff;border-radius:10px}
+#save{margin-left:auto}footer{margin:18px 4px;color:#535d7a;font-size:14px}
+</style>
+<main>
+<header><strong>КОМАНДА 10 &nbsp; / &nbsp; РЕЧЬ</strong><span>Vosk · RuBERT-tiny2</span></header>
+<h1>Проверка на живой речи</h1>
+<p>Прочитайте каждую фразу своим голосом. Записывайте только себя, без посторонних разговоров. В конце списка есть две постановочные угрозы.</p>
+<nav id="steps" aria-label="Выбор фразы"></nav>
+<section>
+<small id="progress"></small>
+<h1 id="prompt"></h1>
+<p id="hint"></p>
+<audio id="preview" controls hidden></audio>
+<div class="actions">
+<button class="primary" id="mic">Записать</button>
+<label class="pick">Из файла<input id="file" type="file" accept="audio/*,.wav,.m4a,.mp3,.ogg" hidden></label>
+<button class="primary" id="save" disabled>Проверить и сохранить</button>
+</div>
+<p id="result" role="status" hidden></p>
+<button id="next" hidden>Следующая фраза →</button>
+</section>
+<section id="finish" hidden>
+<strong>Все шесть записей сохранены на Mac</strong>
+<p>Остановите демо в терминале сочетанием Ctrl+C. Если хотите приложить голос и расшифровки к проекту, прослушайте файлы и проверьте текст. Только после этого выполните команду и подтвердите копирование.</p>
+<code id="command"></code>
+</section>
+<footer>Запись длится до 15 секунд. До нажатия «Проверить и сохранить» звук остаётся в браузере. Повторное сохранение заменит только выбранную фразу в текущей сессии. Сервер работает на этом Mac. Ничего не отправляется в Telegram или GitHub.</footer>
+</main>
+<script>
+'use strict';
+const prompts=__PROMPTS__;
+const el=id=>document.getElementById(id);
+const mic=el('mic'), preview=el('preview'), save=el('save'), file=el('file'), steps=el('steps');
+const records=Array(prompts.length).fill(null);
+let i=0, recorder=null, timer=null, blob=null, context=null, busy=false;
+function status(s){el('result').textContent=s;el('result').hidden=!s}
+function lock(b){busy=b;mic.disabled=b;save.disabled=b||!blob;file.disabled=b;el('next').disabled=b;for(const btn of steps.children)btn.disabled=b}
+function clearPreview(){
+ preview.pause(); if(preview.getAttribute('src')) URL.revokeObjectURL(preview.src);
+ preview.removeAttribute('src');preview.hidden=true;blob=null;file.value='';save.disabled=true
+}
+function showAudio(b){
+ clearPreview();blob=b;preview.src=URL.createObjectURL(b);preview.hidden=false;mic.textContent='Перезаписать';
+ el('next').hidden=true;status('Прослушайте фразу перед сохранением.');lock(false)
+}
+function select(n){
+ if(busy)return;
+ clearPreview();i=n;mic.textContent='Записать';
+ for(const [j,btn] of [...steps.children].entries()){
+  btn.setAttribute('aria-current',String(i===j));btn.classList.toggle('done',!!records[j]);btn.textContent=String(j+1)+(records[j]?' ✓':'')
+ }
+ el('progress').textContent='ФРАЗА '+(i+1)+' ИЗ '+prompts.length+'    ·    СОХРАНЕНО '+records.filter(Boolean).length;
+ el('prompt').textContent=prompts[i][1];el('hint').textContent='Ожидаемый класс — '+prompts[i][0];
+ const r=records[i];el('next').hidden=!r||records.every(Boolean);
+ status(r?'Vosk распознал «'+r.transcript+'».\nПрогноз RuBERT — '+r.label+' ('+(100*r.confidence).toFixed(1)+' %). '+
+ (r.label===r.expected?'Класс совпал.':'Класс отличается от ожидаемого.')+'\nЗапись в data/voice_sessions/'+r.folder:'')
+}
+prompts.forEach((p,j)=>{const b=document.createElement('button');b.onclick=()=>select(j);steps.append(b)});
+el('next').onclick=()=>{let n=records.findIndex((r,k)=>k>i&&!r);select(n<0?records.indexOf(null):n)};
+file.onchange=()=>{const f=file.files[0];if(!f)return;if(f.size>10485760){status('Файл больше 10 МБ.');return}showAudio(f)};
+function stop(){if(recorder&&recorder.state==='recording'){clearTimeout(timer);mic.disabled=true;recorder.stop()}}
+mic.onclick=async()=>{
+ if(recorder){stop();return}
+ let stream;
+ try{
+  preview.pause();lock(true);status('Разрешите браузеру использовать микрофон.');
+  stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  const chunks=[];recorder=new MediaRecorder(stream);
+  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+  recorder.onstop=()=>{
+   clearTimeout(timer);stream.getTracks().forEach(t=>t.stop());
+   const b=new Blob(chunks,{type:recorder.mimeType});recorder=null;mic.className='primary';
+   if(b.size)showAudio(b);else{lock(false);mic.textContent='Записать';status('Нет звука. Повторите запись.')}
+  };
+  recorder.start();mic.className='recording';mic.disabled=false;mic.textContent='Остановить';status('Идёт запись. Прочитайте фразу и нажмите «Остановить».');timer=setTimeout(stop,15000)
+ }catch(e){if(stream)stream.getTracks().forEach(t=>t.stop());recorder=null;lock(false);status('Не удалось включить микрофон. Разрешите доступ в браузере или выберите запись из Диктофона.')}
+};
+function encode(samples){
+ const bytes=new ArrayBuffer(44+2*samples.length), v=new DataView(bytes);
+ const chars=(offset,s)=>[...s].forEach((ch,n)=>v.setUint8(offset+n,ch.charCodeAt(0)));
+ chars(0,'RIFF');v.setUint32(4,bytes.byteLength-8,true);chars(8,'WAVEfmt ');v.setUint32(16,16,true);
+ v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,16000,true);v.setUint32(28,32000,true);
+ v.setUint16(32,2,true);v.setUint16(34,16,true);chars(36,'data');v.setUint32(40,bytes.byteLength-44,true);
+ samples.forEach((s,j)=>v.setInt16(44+2*j,Math.round(Math.max(-1,Math.min(1,s))*32767),true));return bytes
+}
+save.onclick=async()=>{
+ if(busy||!blob)return;lock(true);preview.pause();status('Распознаём речь и сверяем прогнозы…');
+ try{
+  context=context||new AudioContext();const a=await context.decodeAudioData(await blob.arrayBuffer());
+  if(a.duration>20||a.duration<1)throw Error('Нужна запись от 1 до 20 секунд.');
+  const offline=new OfflineAudioContext(1,Math.round(16000*a.duration),16000);
+  const src=offline.createBufferSource();src.buffer=a;src.connect(offline.destination);src.start();
+  const wav=encode((await offline.startRendering()).getChannelData(0));
+  const resp=await fetch(location.pathname+'/'+(i+1),{method:'POST',headers:{'Content-Type':'audio/wav'},body:wav});
+  const r=await resp.json();if(!resp.ok)throw Error(r.detail||'Ошибка сервера.');
+  records[i]=r;lock(false);select(i);
+  if(records.every(Boolean)){
+   el('finish').hidden=false;el('command').textContent='.venv-nlp/bin/python scripts/voice_session.py export '+r.folder
+  }
+ }catch(e){status('Не удалось сохранить запись. '+e.message+' Попробуйте WAV или запись с микрофона.');lock(false)}
+};
+select(0);
+</script>
+</html>
