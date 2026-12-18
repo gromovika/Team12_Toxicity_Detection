@@ -1,0 +1,95 @@
+{
+  "spec": {
+    "dataset_sha256": "426e6bd2514fb974b68c3794da6862f5c67a34f32bdd41efeb5266a101048381",
+    "split_sha256": "02a4adca646b95884e586b1785e43c9db6d86f82da5432c2c48ef406116e300e",
+    "seed": 42,
+    "classes": [
+      "neutral",
+      "offensive",
+      "toxic"
+    ],
+    "sizes": [
+      167930,
+      35985,
+      35985
+    ],
+    "mode": "full"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "system": "Darwin",
+    "arch": "arm64",
+    "torch": "2.16.0",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.9.1",
+    "transformers": "4.53.3",
+    "pandas": "2.3.3",
+    "tokenizers": "0.21.4",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "joblib": "1.6.0"
+  },
+  "parameters": {
+    "batch_size": 64,
+    "epochs": 6,
+    "lr": 0.001,
+    "max_len": 96,
+    "patience": 2,
+    "device": "mps",
+    "class_weights": [
+      0.6266359922428881,
+      1.6113848747917459,
+      3.82850031748478
+    ],
+    "dimension": 300,
+    "source": "cc.ru.300.vec.gz",
+    "matched": 38502,
+    "vocab_size": 40000,
+    "trainable": true
+  },
+  "best_epoch": 1,
+  "validation": {
+    "accuracy": 0.9623454217034876,
+    "macro_f1": 0.8917947466141928,
+    "weighted_f1": 0.9619142747749249,
+    "macro_ap_ovr": 0.9376674742603576,
+    "toxic_recall": 0.8498168498168498,
+    "confusion_matrix": [
+      [
+        30069,
+        367,
+        111
+      ],
+      [
+        696,
+        3865,
+        58
+      ],
+      [
+        81,
+        42,
+        696
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2931695657186239,
+      "val_macro_f1": 0.8917947466141928,
+      "seconds": 152.40440429199953
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.15257717826744363,
+      "val_macro_f1": 0.888811736988646,
+      "seconds": 147.32959454099182
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10514220302487608,
+      "val_macro_f1": 0.8802721820266552,
+      "seconds": 148.32159116701223
+    }
+  ]
+}

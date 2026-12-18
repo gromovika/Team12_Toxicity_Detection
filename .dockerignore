@@ -24,3 +24,6 @@ docs
 # Experimental candidates must not be baked into the production API image.
 artifacts/candidate*_model.joblib
 artifacts/candidate*_metadata.json
+.venv*
+reports
+**/.venv*

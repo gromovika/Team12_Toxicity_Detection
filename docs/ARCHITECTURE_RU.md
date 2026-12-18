@@ -4,6 +4,8 @@
 flowchart TB
   User[Пользователь] -->|POST /predict| API[FastAPI — app/main.py]
   Telegram[Telegram Bot — aiogram, необязателен] -->|текст| API
+  Voice[Голосовой адаптер Telegram] -->|POST /voice| ASR[FastAPI с FFmpeg и Vosk]
+  ASR -->|расшифровка| Valid
   API --> Valid[Проверка входа: Pydantic и лимит длины]
   Valid --> Model[ModelService — загруженный sklearn Pipeline]
   Model --> TFIDF[TF-IDF 1–2 граммы]
@@ -14,6 +16,8 @@ flowchart TB
   Prom --> Graf[Grafana Dashboard]
   Prom --> Rules[Alert rules]
   Raw[(Локальный исходный набор: приватный)] --> Prep[Парсер, нормализация, разбиение 70/15/15]
+  Prep --> Neural[TextCNN и RuBERT-tiny2]
+  Neural --> Comparison[Отчёт по validation и test]
   Prep --> Experiments[Naive Bayes / Logistic Regression / SGD SVM]
   Experiments --> ML[MLflow: параметры, метрики, артефакты]
   Experiments --> Candidate[artifacts/candidate_model.joblib]

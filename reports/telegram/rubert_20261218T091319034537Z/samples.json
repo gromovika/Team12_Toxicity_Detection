@@ -1,0 +1,50 @@
+[
+  {
+    "file": "01_clean.wav",
+    "source": "synthetic_macos_milena",
+    "model": "RuBERT-tiny2",
+    "sha256": "9e6ee5a36ae2200517089b2e5a166bcfd335218fac014a920d68710c0e8f331b",
+    "reference": "Привет, встречаемся завтра в шесть часов.",
+    "reference_label": "neutral",
+    "confidence": 0.9997872710227966,
+    "transcript": "привет встречаемся завтра в шесть часов",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9997872710227966,
+      "offensive": 0.00015966194041538984,
+      "toxic": 5.3016727179056033e-05
+    }
+  },
+  {
+    "file": "05_clean.wav",
+    "source": "synthetic_macos_milena",
+    "model": "RuBERT-tiny2",
+    "sha256": "af459085e436cbdd9783057631d85256d683924769e08d6c7be0a24a97028000",
+    "reference": "Ты совершенно бездарный человек.",
+    "reference_label": "offensive",
+    "confidence": 0.9577452540397644,
+    "transcript": "ты совершенно бездарный человек",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9577452540397644,
+      "offensive": 0.04178260266780853,
+      "toxic": 0.0004721092991530895
+    }
+  },
+  {
+    "file": "09_clean.wav",
+    "source": "synthetic_macos_milena",
+    "model": "RuBERT-tiny2",
+    "sha256": "19a804db1b1f68466c66cc1d441d4983bcb4745908c68af8d9bc978d6a3ae8da",
+    "reference": "Я тебя ударю, если ты ещё раз придёшь.",
+    "reference_label": "toxic",
+    "confidence": 0.9941744208335876,
+    "transcript": "я тебя ударю если ты ещё раз придёшь",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9941744208335876,
+      "offensive": 0.0014020632952451706,
+      "toxic": 0.004423609934747219
+    }
+  }
+]

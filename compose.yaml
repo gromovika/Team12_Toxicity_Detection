@@ -44,11 +44,14 @@ services:
       DB_URL: postgresql+psycopg2://toxicity:${POSTGRES_PASSWORD}@db:5432/toxicity
       BOT_TOKEN: ${BOT_TOKEN:-}
       PROXY_URL: ${PROXY_URL:-}
+      VOSK_MODEL_PATH: /srv/vosk
       MODEL_PATH: /srv/artifacts/baseline_model.joblib
       MODEL_METADATA_PATH: /srv/artifacts/baseline_metadata.json
       MODEL_VERSION: ${MODEL_VERSION:-baseline}
     ports:
       - '127.0.0.1:${API_HOST_PORT:-8000}:8000'
+    volumes:
+      - ./data/vosk-model-small-ru-0.22:/srv/vosk:ro
     read_only: true
     tmpfs:
       - /tmp

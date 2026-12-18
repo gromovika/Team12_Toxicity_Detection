@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "dataset_sha256": "426e6bd2514fb974b68c3794da6862f5c67a34f32bdd41efeb5266a101048381",
+    "split_sha256": "02a4adca646b95884e586b1785e43c9db6d86f82da5432c2c48ef406116e300e",
+    "seed": 42,
+    "classes": [
+      "neutral",
+      "offensive",
+      "toxic"
+    ],
+    "sizes": [
+      167930,
+      35985,
+      35985
+    ],
+    "mode": "full"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "arch": "x86_64",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  },
+  "validation": {
+    "accuracy": 0.914853411143532,
+    "macro_f1": 0.6317256428760257,
+    "weighted_f1": 0.8991757104053314,
+    "macro_ap_ovr": 0.8441328325093224,
+    "toxic_recall": 0.17094017094017094,
+    "confusion_matrix": [
+      [
+        30507,
+        40,
+        0
+      ],
+      [
+        2345,
+        2274,
+        0
+      ],
+      [
+        616,
+        63,
+        140
+      ]
+    ]
+  },
+  "parameters": {
+    "model": "Naive Bayes"
+  }
+}

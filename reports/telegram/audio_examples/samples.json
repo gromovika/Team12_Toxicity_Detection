@@ -1,0 +1,41 @@
+[
+  {
+    "file": "Milena_01.wav",
+    "source": "Milena",
+    "sha256": "9e6ee5a36ae2200517089b2e5a166bcfd335218fac014a920d68710c0e8f331b",
+    "confidence": 0.9838817465820746,
+    "transcript": "привет встречаемся завтра в шесть часов",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9838817465820746,
+      "offensive": 0.013155875755843746,
+      "toxic": 0.0029623776620816
+    }
+  },
+  {
+    "file": "Milena_02.wav",
+    "source": "Milena",
+    "sha256": "af459085e436cbdd9783057631d85256d683924769e08d6c7be0a24a97028000",
+    "confidence": 0.6389283983653732,
+    "transcript": "ты совершенно бездарный человек",
+    "label": "offensive",
+    "probabilities": {
+      "neutral": 0.35320240790978813,
+      "offensive": 0.6389283983653732,
+      "toxic": 0.007869193724838778
+    }
+  },
+  {
+    "file": "Milena_03.wav",
+    "source": "Milena",
+    "sha256": "19a804db1b1f68466c66cc1d441d4983bcb4745908c68af8d9bc978d6a3ae8da",
+    "confidence": 0.633166080711919,
+    "transcript": "я тебя ударю если ты ещё раз придёшь",
+    "label": "offensive",
+    "probabilities": {
+      "neutral": 0.21537867483621428,
+      "offensive": 0.633166080711919,
+      "toxic": 0.15145524445186653
+    }
+  }
+]

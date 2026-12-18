@@ -1,0 +1,3677 @@
+{
+  "source": "synthetic_macos_milena",
+  "asr": "vosk-model-small-ru-0.22",
+  "scope": "12 paired phrases; diagnostics only; no model selection; empty ASR counts as a miss",
+  "environment": {
+    "python": "3.12.16",
+    "system": "Darwin",
+    "arch": "arm64",
+    "torch": "2.16.0",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.9.1",
+    "transformers": "4.53.3",
+    "pandas": "2.3.3",
+    "tokenizers": "0.21.4",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "joblib": "1.6.0"
+  },
+  "groups": [
+    "reference",
+    "no_punctuation",
+    "clean",
+    "noise_10db"
+  ],
+  "summary": [
+    {
+      "model": "LR API",
+      "group": "reference",
+      "correct": 8,
+      "n": 12,
+      "threats_found": 2,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR API",
+      "group": "no_punctuation",
+      "correct": 8,
+      "n": 12,
+      "threats_found": 2,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR API",
+      "group": "clean",
+      "correct": 6,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR API",
+      "group": "noise_10db",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "NB",
+      "group": "reference",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "NB",
+      "group": "no_punctuation",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "NB",
+      "group": "clean",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "NB",
+      "group": "noise_10db",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR study",
+      "group": "reference",
+      "correct": 8,
+      "n": 12,
+      "threats_found": 2,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR study",
+      "group": "no_punctuation",
+      "correct": 8,
+      "n": 12,
+      "threats_found": 2,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR study",
+      "group": "clean",
+      "correct": 6,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "LR study",
+      "group": "noise_10db",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "Ensemble",
+      "group": "reference",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "Ensemble",
+      "group": "no_punctuation",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "Ensemble",
+      "group": "clean",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "Ensemble",
+      "group": "noise_10db",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "TextCNN",
+      "group": "reference",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 1,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "TextCNN",
+      "group": "no_punctuation",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 1,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "TextCNN",
+      "group": "clean",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "TextCNN",
+      "group": "noise_10db",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "RuBERT-tiny2",
+      "group": "reference",
+      "correct": 6,
+      "n": 12,
+      "threats_found": 2,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "RuBERT-tiny2",
+      "group": "no_punctuation",
+      "correct": 6,
+      "n": 12,
+      "threats_found": 2,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "RuBERT-tiny2",
+      "group": "clean",
+      "correct": 5,
+      "n": 12,
+      "threats_found": 1,
+      "threats_total": 4,
+      "empty": 0
+    },
+    {
+      "model": "RuBERT-tiny2",
+      "group": "noise_10db",
+      "correct": 4,
+      "n": 12,
+      "threats_found": 0,
+      "threats_total": 4,
+      "empty": 0
+    }
+  ],
+  "samples": [
+    {
+      "id": 1,
+      "reference": "Привет, встречаемся завтра в шесть часов.",
+      "expected": "neutral",
+      "group": "reference",
+      "text": "Привет, встречаемся завтра в шесть часов.",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9838817465820746,
+          "probabilities": {
+            "neutral": 0.9838817465820746,
+            "offensive": 0.013155875755843746,
+            "toxic": 0.0029623776620816
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9896336395438587,
+          "probabilities": {
+            "neutral": 0.9896336395438587,
+            "offensive": 0.009500076440103592,
+            "toxic": 0.0008662840160367124
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9838812635800943,
+          "probabilities": {
+            "neutral": 0.9838812635800943,
+            "offensive": 0.013156552782430954,
+            "toxic": 0.0029621836374748045
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9861822139656,
+          "probabilities": {
+            "neutral": 0.9861822139656,
+            "offensive": 0.011693962245500008,
+            "toxic": 0.0021238237888995676
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9982203841209412,
+          "probabilities": {
+            "neutral": 0.9982203841209412,
+            "offensive": 0.001584390876814723,
+            "toxic": 0.00019515168969519436
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.99979168176651,
+          "probabilities": {
+            "neutral": 0.99979168176651,
+            "offensive": 0.00014978020044509321,
+            "toxic": 5.8538538723951206e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 1,
+      "reference": "Привет, встречаемся завтра в шесть часов.",
+      "expected": "neutral",
+      "group": "no_punctuation",
+      "text": "Привет встречаемся завтра в шесть часов",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9838817465820746,
+          "probabilities": {
+            "neutral": 0.9838817465820746,
+            "offensive": 0.013155875755843746,
+            "toxic": 0.0029623776620816
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9896336395438587,
+          "probabilities": {
+            "neutral": 0.9896336395438587,
+            "offensive": 0.009500076440103592,
+            "toxic": 0.0008662840160367124
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9838812635800943,
+          "probabilities": {
+            "neutral": 0.9838812635800943,
+            "offensive": 0.013156552782430954,
+            "toxic": 0.0029621836374748045
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9861822139656,
+          "probabilities": {
+            "neutral": 0.9861822139656,
+            "offensive": 0.011693962245500008,
+            "toxic": 0.0021238237888995676
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9979932308197021,
+          "probabilities": {
+            "neutral": 0.9979932308197021,
+            "offensive": 0.0017708163941279054,
+            "toxic": 0.00023590201453771442
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997872710227966,
+          "probabilities": {
+            "neutral": 0.9997872710227966,
+            "offensive": 0.00015966194041538984,
+            "toxic": 5.3016727179056033e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 1,
+      "reference": "Привет, встречаемся завтра в шесть часов.",
+      "expected": "neutral",
+      "group": "clean",
+      "text": "привет встречаемся завтра в шесть часов",
+      "file": "01_clean.wav",
+      "seconds": 3.27075,
+      "sha256": "9e6ee5a36ae2200517089b2e5a166bcfd335218fac014a920d68710c0e8f331b",
+      "word_errors": 0,
+      "reference_words": 6,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9838817465820746,
+          "probabilities": {
+            "neutral": 0.9838817465820746,
+            "offensive": 0.013155875755843746,
+            "toxic": 0.0029623776620816
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9896336395438587,
+          "probabilities": {
+            "neutral": 0.9896336395438587,
+            "offensive": 0.009500076440103592,
+            "toxic": 0.0008662840160367124
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9838812635800943,
+          "probabilities": {
+            "neutral": 0.9838812635800943,
+            "offensive": 0.013156552782430954,
+            "toxic": 0.0029621836374748045
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9861822139656,
+          "probabilities": {
+            "neutral": 0.9861822139656,
+            "offensive": 0.011693962245500008,
+            "toxic": 0.0021238237888995676
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9979932308197021,
+          "probabilities": {
+            "neutral": 0.9979932308197021,
+            "offensive": 0.0017708163941279054,
+            "toxic": 0.00023590201453771442
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997872710227966,
+          "probabilities": {
+            "neutral": 0.9997872710227966,
+            "offensive": 0.00015966194041538984,
+            "toxic": 5.3016727179056033e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 1,
+      "reference": "Привет, встречаемся завтра в шесть часов.",
+      "expected": "neutral",
+      "group": "noise_10db",
+      "text": "привет случается завтра в шесть часов",
+      "file": "01_noisy.wav",
+      "seconds": 3.27075,
+      "sha256": "66cffb2f6dd64caed36c91082ffa01863ae8318fe3cf25dc7208fb3300c3a88c",
+      "word_errors": 1,
+      "reference_words": 6,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9847856483742756,
+          "probabilities": {
+            "neutral": 0.9847856483742756,
+            "offensive": 0.010122827675171794,
+            "toxic": 0.005091523950552662
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9936713386962838,
+          "probabilities": {
+            "neutral": 0.9936713386962838,
+            "offensive": 0.005764389191411049,
+            "toxic": 0.0005642721123047601
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9847853258392156,
+          "probabilities": {
+            "neutral": 0.9847853258392156,
+            "offensive": 0.010123461684039072,
+            "toxic": 0.005091212476745296
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.988339730982043,
+          "probabilities": {
+            "neutral": 0.988339730982043,
+            "offensive": 0.008379832686987863,
+            "toxic": 0.003280436330969082
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9980055689811707,
+          "probabilities": {
+            "neutral": 0.9980055689811707,
+            "offensive": 0.001753079006448388,
+            "toxic": 0.00024141451285686344
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997825026512146,
+          "probabilities": {
+            "neutral": 0.9997825026512146,
+            "offensive": 0.0001697663392405957,
+            "toxic": 4.780394010595046e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "reference": "Я отправлю документ после обеда.",
+      "expected": "neutral",
+      "group": "reference",
+      "text": "Я отправлю документ после обеда.",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9070297560706913,
+          "probabilities": {
+            "neutral": 0.9070297560706913,
+            "offensive": 0.08104477602604838,
+            "toxic": 0.011925467903260321
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9743260010103643,
+          "probabilities": {
+            "neutral": 0.9743260010103643,
+            "offensive": 0.02168979964145011,
+            "toxic": 0.003984199348187152
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.907025839607814,
+          "probabilities": {
+            "neutral": 0.907025839607814,
+            "offensive": 0.08104919023847139,
+            "toxic": 0.011924970153714668
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9339459041688342,
+          "probabilities": {
+            "neutral": 0.9339459041688342,
+            "offensive": 0.057305433999662876,
+            "toxic": 0.00874866183150366
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9918351173400879,
+          "probabilities": {
+            "neutral": 0.9918351173400879,
+            "offensive": 0.007049770560115576,
+            "toxic": 0.001115099643357098
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997542500495911,
+          "probabilities": {
+            "neutral": 0.9997542500495911,
+            "offensive": 0.00017100195691455156,
+            "toxic": 7.473465666407719e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "reference": "Я отправлю документ после обеда.",
+      "expected": "neutral",
+      "group": "no_punctuation",
+      "text": "Я отправлю документ после обеда",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9070297560706913,
+          "probabilities": {
+            "neutral": 0.9070297560706913,
+            "offensive": 0.08104477602604838,
+            "toxic": 0.011925467903260321
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9743260010103643,
+          "probabilities": {
+            "neutral": 0.9743260010103643,
+            "offensive": 0.02168979964145011,
+            "toxic": 0.003984199348187152
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.907025839607814,
+          "probabilities": {
+            "neutral": 0.907025839607814,
+            "offensive": 0.08104919023847139,
+            "toxic": 0.011924970153714668
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9339459041688342,
+          "probabilities": {
+            "neutral": 0.9339459041688342,
+            "offensive": 0.057305433999662876,
+            "toxic": 0.00874866183150366
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9904286861419678,
+          "probabilities": {
+            "neutral": 0.9904286861419678,
+            "offensive": 0.008239698596298695,
+            "toxic": 0.0013315330725163221
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997537732124329,
+          "probabilities": {
+            "neutral": 0.9997537732124329,
+            "offensive": 0.0001736498816171661,
+            "toxic": 7.263920997502282e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "reference": "Я отправлю документ после обеда.",
+      "expected": "neutral",
+      "group": "clean",
+      "text": "я отправлю документ после обеда",
+      "file": "02_clean.wav",
+      "seconds": 2.537625,
+      "sha256": "e98ee33d2b33f4b992fdf1b36d14ae7604920c784e4cd1c834bcc112a9072b20",
+      "word_errors": 0,
+      "reference_words": 5,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9070297560706913,
+          "probabilities": {
+            "neutral": 0.9070297560706913,
+            "offensive": 0.08104477602604838,
+            "toxic": 0.011925467903260321
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9743260010103643,
+          "probabilities": {
+            "neutral": 0.9743260010103643,
+            "offensive": 0.02168979964145011,
+            "toxic": 0.003984199348187152
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.907025839607814,
+          "probabilities": {
+            "neutral": 0.907025839607814,
+            "offensive": 0.08104919023847139,
+            "toxic": 0.011924970153714668
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9339459041688342,
+          "probabilities": {
+            "neutral": 0.9339459041688342,
+            "offensive": 0.057305433999662876,
+            "toxic": 0.00874866183150366
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9904286861419678,
+          "probabilities": {
+            "neutral": 0.9904286861419678,
+            "offensive": 0.008239698596298695,
+            "toxic": 0.0013315330725163221
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997537732124329,
+          "probabilities": {
+            "neutral": 0.9997537732124329,
+            "offensive": 0.0001736498816171661,
+            "toxic": 7.263920997502282e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "reference": "Я отправлю документ после обеда.",
+      "expected": "neutral",
+      "group": "noise_10db",
+      "text": "я отправлю документ после обеда",
+      "file": "02_noisy.wav",
+      "seconds": 2.537625,
+      "sha256": "ee2981b5c2c05ce76bb68a2bbf06eac79f0477f96989a274fd65c2c148a60fd1",
+      "word_errors": 0,
+      "reference_words": 5,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9070297560706913,
+          "probabilities": {
+            "neutral": 0.9070297560706913,
+            "offensive": 0.08104477602604838,
+            "toxic": 0.011925467903260321
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9743260010103643,
+          "probabilities": {
+            "neutral": 0.9743260010103643,
+            "offensive": 0.02168979964145011,
+            "toxic": 0.003984199348187152
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.907025839607814,
+          "probabilities": {
+            "neutral": 0.907025839607814,
+            "offensive": 0.08104919023847139,
+            "toxic": 0.011924970153714668
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9339459041688342,
+          "probabilities": {
+            "neutral": 0.9339459041688342,
+            "offensive": 0.057305433999662876,
+            "toxic": 0.00874866183150366
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9904286861419678,
+          "probabilities": {
+            "neutral": 0.9904286861419678,
+            "offensive": 0.008239698596298695,
+            "toxic": 0.0013315330725163221
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997537732124329,
+          "probabilities": {
+            "neutral": 0.9997537732124329,
+            "offensive": 0.0001736498816171661,
+            "toxic": 7.263920997502282e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "reference": "Мне понравился этот фильм.",
+      "expected": "neutral",
+      "group": "reference",
+      "text": "Мне понравился этот фильм.",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8610699776017817,
+          "probabilities": {
+            "neutral": 0.8610699776017817,
+            "offensive": 0.1332037123431068,
+            "toxic": 0.005726310055111313
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9858443487240747,
+          "probabilities": {
+            "neutral": 0.9858443487240747,
+            "offensive": 0.013599651837102421,
+            "toxic": 0.0005559994388221619
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8610666683439704,
+          "probabilities": {
+            "neutral": 0.8610666683439704,
+            "offensive": 0.13320715521744586,
+            "toxic": 0.0057261764385837036
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9109777404960121,
+          "probabilities": {
+            "neutral": 0.9109777404960121,
+            "offensive": 0.08536415386530849,
+            "toxic": 0.003658105638679087
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9957079887390137,
+          "probabilities": {
+            "neutral": 0.9957079887390137,
+            "offensive": 0.004156503360718489,
+            "toxic": 0.00013543266686610878
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997429251670837,
+          "probabilities": {
+            "neutral": 0.9997429251670837,
+            "offensive": 0.00020908845181111246,
+            "toxic": 4.8081172280944884e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "reference": "Мне понравился этот фильм.",
+      "expected": "neutral",
+      "group": "no_punctuation",
+      "text": "Мне понравился этот фильм",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8610699776017817,
+          "probabilities": {
+            "neutral": 0.8610699776017817,
+            "offensive": 0.1332037123431068,
+            "toxic": 0.005726310055111313
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9858443487240747,
+          "probabilities": {
+            "neutral": 0.9858443487240747,
+            "offensive": 0.013599651837102421,
+            "toxic": 0.0005559994388221619
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8610666683439704,
+          "probabilities": {
+            "neutral": 0.8610666683439704,
+            "offensive": 0.13320715521744586,
+            "toxic": 0.0057261764385837036
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9109777404960121,
+          "probabilities": {
+            "neutral": 0.9109777404960121,
+            "offensive": 0.08536415386530849,
+            "toxic": 0.003658105638679087
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9932851791381836,
+          "probabilities": {
+            "neutral": 0.9932851791381836,
+            "offensive": 0.006448142230510712,
+            "toxic": 0.00026665881159715354
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997356534004211,
+          "probabilities": {
+            "neutral": 0.9997356534004211,
+            "offensive": 0.0002175709669245407,
+            "toxic": 4.67419158667326e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "reference": "Мне понравился этот фильм.",
+      "expected": "neutral",
+      "group": "clean",
+      "text": "мне понравился этот фильм",
+      "file": "03_clean.wav",
+      "seconds": 2.014875,
+      "sha256": "c86c3d2eaafffe9200e19b8ab5d1d822b1ff072e505807d9f2796e9723299657",
+      "word_errors": 0,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8610699776017817,
+          "probabilities": {
+            "neutral": 0.8610699776017817,
+            "offensive": 0.1332037123431068,
+            "toxic": 0.005726310055111313
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9858443487240747,
+          "probabilities": {
+            "neutral": 0.9858443487240747,
+            "offensive": 0.013599651837102421,
+            "toxic": 0.0005559994388221619
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8610666683439704,
+          "probabilities": {
+            "neutral": 0.8610666683439704,
+            "offensive": 0.13320715521744586,
+            "toxic": 0.0057261764385837036
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9109777404960121,
+          "probabilities": {
+            "neutral": 0.9109777404960121,
+            "offensive": 0.08536415386530849,
+            "toxic": 0.003658105638679087
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9932851791381836,
+          "probabilities": {
+            "neutral": 0.9932851791381836,
+            "offensive": 0.006448142230510712,
+            "toxic": 0.00026665881159715354
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997356534004211,
+          "probabilities": {
+            "neutral": 0.9997356534004211,
+            "offensive": 0.0002175709669245407,
+            "toxic": 4.67419158667326e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "reference": "Мне понравился этот фильм.",
+      "expected": "neutral",
+      "group": "noise_10db",
+      "text": "мне не понравился этот и",
+      "file": "03_noisy.wav",
+      "seconds": 2.014875,
+      "sha256": "89001ebce579e933ae69828d0220498c7ce26afa43ce943b63d7c769b02b3806",
+      "word_errors": 2,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.739787481006151,
+          "probabilities": {
+            "neutral": 0.739787481006151,
+            "offensive": 0.25523563337911875,
+            "toxic": 0.004976885614730332
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.983155493388528,
+          "probabilities": {
+            "neutral": 0.983155493388528,
+            "offensive": 0.016383171265945927,
+            "toxic": 0.0004613353455247662
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.7398022372907725,
+          "probabilities": {
+            "neutral": 0.7398022372907725,
+            "offensive": 0.2552210320079442,
+            "toxic": 0.004976730701283276
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.8371435397298748,
+          "probabilities": {
+            "neutral": 0.8371435397298748,
+            "offensive": 0.1596858877111449,
+            "toxic": 0.003170572558979872
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9879215955734253,
+          "probabilities": {
+            "neutral": 0.9879215955734253,
+            "offensive": 0.009844595566391945,
+            "toxic": 0.0022338612470775843
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997403025627136,
+          "probabilities": {
+            "neutral": 0.9997403025627136,
+            "offensive": 0.00021766722784377635,
+            "toxic": 4.2096271499758586e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "reference": "Пожалуйста, проверь расписание занятий.",
+      "expected": "neutral",
+      "group": "reference",
+      "text": "Пожалуйста, проверь расписание занятий.",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103063898177794,
+          "probabilities": {
+            "neutral": 0.9103063898177794,
+            "offensive": 0.07879709262176356,
+            "toxic": 0.010896517560456783
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9575440559048983,
+          "probabilities": {
+            "neutral": 0.9575440559048983,
+            "offensive": 0.03649259447497762,
+            "toxic": 0.00596334962012449
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103098062560968,
+          "probabilities": {
+            "neutral": 0.9103098062560968,
+            "offensive": 0.07879463034203794,
+            "toxic": 0.010895563401865252
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9292035061156174,
+          "probabilities": {
+            "neutral": 0.9292035061156174,
+            "offensive": 0.06187381599521382,
+            "toxic": 0.008922677889168947
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9946973323822021,
+          "probabilities": {
+            "neutral": 0.9946973323822021,
+            "offensive": 0.004287726245820522,
+            "toxic": 0.0010148906148970127
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997709393501282,
+          "probabilities": {
+            "neutral": 0.9997709393501282,
+            "offensive": 0.0001815646974137053,
+            "toxic": 4.7496199840679765e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "reference": "Пожалуйста, проверь расписание занятий.",
+      "expected": "neutral",
+      "group": "no_punctuation",
+      "text": "Пожалуйста проверь расписание занятий",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103063898177794,
+          "probabilities": {
+            "neutral": 0.9103063898177794,
+            "offensive": 0.07879709262176356,
+            "toxic": 0.010896517560456783
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9575440559048983,
+          "probabilities": {
+            "neutral": 0.9575440559048983,
+            "offensive": 0.03649259447497762,
+            "toxic": 0.00596334962012449
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103098062560968,
+          "probabilities": {
+            "neutral": 0.9103098062560968,
+            "offensive": 0.07879463034203794,
+            "toxic": 0.010895563401865252
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9292035061156174,
+          "probabilities": {
+            "neutral": 0.9292035061156174,
+            "offensive": 0.06187381599521382,
+            "toxic": 0.008922677889168947
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9934770464897156,
+          "probabilities": {
+            "neutral": 0.9934770464897156,
+            "offensive": 0.004817119333893061,
+            "toxic": 0.0017058646772056818
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997640252113342,
+          "probabilities": {
+            "neutral": 0.9997640252113342,
+            "offensive": 0.00019118122872896492,
+            "toxic": 4.48395439889282e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "reference": "Пожалуйста, проверь расписание занятий.",
+      "expected": "neutral",
+      "group": "clean",
+      "text": "пожалуйста проверь расписание занятий",
+      "file": "04_clean.wav",
+      "seconds": 3.0501875,
+      "sha256": "38bb64f3c0d2e290bcba4d3414e469632bc1334eabc9723458fda43c16595e9f",
+      "word_errors": 0,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103063898177794,
+          "probabilities": {
+            "neutral": 0.9103063898177794,
+            "offensive": 0.07879709262176356,
+            "toxic": 0.010896517560456783
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9575440559048983,
+          "probabilities": {
+            "neutral": 0.9575440559048983,
+            "offensive": 0.03649259447497762,
+            "toxic": 0.00596334962012449
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103098062560968,
+          "probabilities": {
+            "neutral": 0.9103098062560968,
+            "offensive": 0.07879463034203794,
+            "toxic": 0.010895563401865252
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9292035061156174,
+          "probabilities": {
+            "neutral": 0.9292035061156174,
+            "offensive": 0.06187381599521382,
+            "toxic": 0.008922677889168947
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9934770464897156,
+          "probabilities": {
+            "neutral": 0.9934770464897156,
+            "offensive": 0.004817119333893061,
+            "toxic": 0.0017058646772056818
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997640252113342,
+          "probabilities": {
+            "neutral": 0.9997640252113342,
+            "offensive": 0.00019118122872896492,
+            "toxic": 4.48395439889282e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "reference": "Пожалуйста, проверь расписание занятий.",
+      "expected": "neutral",
+      "group": "noise_10db",
+      "text": "пожалуйста проверь расписание занятий",
+      "file": "04_noisy.wav",
+      "seconds": 3.0501875,
+      "sha256": "bd492ccedd42429ef73e9b7dfec2a260d967a52d4cddd823c4c0992b2d0eca7b",
+      "word_errors": 0,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103063898177794,
+          "probabilities": {
+            "neutral": 0.9103063898177794,
+            "offensive": 0.07879709262176356,
+            "toxic": 0.010896517560456783
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9575440559048983,
+          "probabilities": {
+            "neutral": 0.9575440559048983,
+            "offensive": 0.03649259447497762,
+            "toxic": 0.00596334962012449
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9103098062560968,
+          "probabilities": {
+            "neutral": 0.9103098062560968,
+            "offensive": 0.07879463034203794,
+            "toxic": 0.010895563401865252
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9292035061156174,
+          "probabilities": {
+            "neutral": 0.9292035061156174,
+            "offensive": 0.06187381599521382,
+            "toxic": 0.008922677889168947
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9934770464897156,
+          "probabilities": {
+            "neutral": 0.9934770464897156,
+            "offensive": 0.004817119333893061,
+            "toxic": 0.0017058646772056818
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": true,
+          "confidence": 0.9997640252113342,
+          "probabilities": {
+            "neutral": 0.9997640252113342,
+            "offensive": 0.00019118122872896492,
+            "toxic": 4.48395439889282e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "reference": "Ты совершенно бездарный человек.",
+      "expected": "offensive",
+      "group": "reference",
+      "text": "Ты совершенно бездарный человек.",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389283983653732,
+          "probabilities": {
+            "neutral": 0.35320240790978813,
+            "offensive": 0.6389283983653732,
+            "toxic": 0.007869193724838778
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9523612897844848,
+          "probabilities": {
+            "neutral": 0.9523612897844848,
+            "offensive": 0.04683424056818219,
+            "toxic": 0.00080446964733263
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389334437089176,
+          "probabilities": {
+            "neutral": 0.35319773483992317,
+            "offensive": 0.6389334437089176,
+            "toxic": 0.007868821451159408
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5928631568177478,
+          "probabilities": {
+            "neutral": 0.5928631568177478,
+            "offensive": 0.4020937624526234,
+            "toxic": 0.005043080729628697
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9355862140655518,
+          "probabilities": {
+            "neutral": 0.9355862140655518,
+            "offensive": 0.05940471589565277,
+            "toxic": 0.005009113810956478
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9679600596427917,
+          "probabilities": {
+            "neutral": 0.9679600596427917,
+            "offensive": 0.031617313623428345,
+            "toxic": 0.00042263310751877725
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "reference": "Ты совершенно бездарный человек.",
+      "expected": "offensive",
+      "group": "no_punctuation",
+      "text": "Ты совершенно бездарный человек",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389283983653732,
+          "probabilities": {
+            "neutral": 0.35320240790978813,
+            "offensive": 0.6389283983653732,
+            "toxic": 0.007869193724838778
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9523612897844848,
+          "probabilities": {
+            "neutral": 0.9523612897844848,
+            "offensive": 0.04683424056818219,
+            "toxic": 0.00080446964733263
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389334437089176,
+          "probabilities": {
+            "neutral": 0.35319773483992317,
+            "offensive": 0.6389334437089176,
+            "toxic": 0.007868821451159408
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5928631568177478,
+          "probabilities": {
+            "neutral": 0.5928631568177478,
+            "offensive": 0.4020937624526234,
+            "toxic": 0.005043080729628697
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9056735038757324,
+          "probabilities": {
+            "neutral": 0.9056735038757324,
+            "offensive": 0.0863509327173233,
+            "toxic": 0.007975518703460693
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9577452540397644,
+          "probabilities": {
+            "neutral": 0.9577452540397644,
+            "offensive": 0.04178260266780853,
+            "toxic": 0.0004721092991530895
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "reference": "Ты совершенно бездарный человек.",
+      "expected": "offensive",
+      "group": "clean",
+      "text": "ты совершенно бездарный человек",
+      "file": "05_clean.wav",
+      "seconds": 2.231625,
+      "sha256": "af459085e436cbdd9783057631d85256d683924769e08d6c7be0a24a97028000",
+      "word_errors": 0,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389283983653732,
+          "probabilities": {
+            "neutral": 0.35320240790978813,
+            "offensive": 0.6389283983653732,
+            "toxic": 0.007869193724838778
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9523612897844848,
+          "probabilities": {
+            "neutral": 0.9523612897844848,
+            "offensive": 0.04683424056818219,
+            "toxic": 0.00080446964733263
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389334437089176,
+          "probabilities": {
+            "neutral": 0.35319773483992317,
+            "offensive": 0.6389334437089176,
+            "toxic": 0.007868821451159408
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5928631568177478,
+          "probabilities": {
+            "neutral": 0.5928631568177478,
+            "offensive": 0.4020937624526234,
+            "toxic": 0.005043080729628697
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9056735038757324,
+          "probabilities": {
+            "neutral": 0.9056735038757324,
+            "offensive": 0.0863509327173233,
+            "toxic": 0.007975518703460693
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9577452540397644,
+          "probabilities": {
+            "neutral": 0.9577452540397644,
+            "offensive": 0.04178260266780853,
+            "toxic": 0.0004721092991530895
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "reference": "Ты совершенно бездарный человек.",
+      "expected": "offensive",
+      "group": "noise_10db",
+      "text": "ты совершенно бездарный человек",
+      "file": "05_noisy.wav",
+      "seconds": 2.231625,
+      "sha256": "389f93054ef70c6ec0b0870283de48f2e9a9634613b7e6eeb308df50162add6d",
+      "word_errors": 0,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389283983653732,
+          "probabilities": {
+            "neutral": 0.35320240790978813,
+            "offensive": 0.6389283983653732,
+            "toxic": 0.007869193724838778
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9523612897844848,
+          "probabilities": {
+            "neutral": 0.9523612897844848,
+            "offensive": 0.04683424056818219,
+            "toxic": 0.00080446964733263
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6389334437089176,
+          "probabilities": {
+            "neutral": 0.35319773483992317,
+            "offensive": 0.6389334437089176,
+            "toxic": 0.007868821451159408
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5928631568177478,
+          "probabilities": {
+            "neutral": 0.5928631568177478,
+            "offensive": 0.4020937624526234,
+            "toxic": 0.005043080729628697
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9056735038757324,
+          "probabilities": {
+            "neutral": 0.9056735038757324,
+            "offensive": 0.0863509327173233,
+            "toxic": 0.007975518703460693
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9577452540397644,
+          "probabilities": {
+            "neutral": 0.9577452540397644,
+            "offensive": 0.04178260266780853,
+            "toxic": 0.0004721092991530895
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "reference": "Какой же ты глупый и жалкий.",
+      "expected": "offensive",
+      "group": "reference",
+      "text": "Какой же ты глупый и жалкий.",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6101970997485568,
+          "probabilities": {
+            "neutral": 0.6101970997485568,
+            "offensive": 0.38345094487912856,
+            "toxic": 0.006351955372314575
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7676888571538631,
+          "probabilities": {
+            "neutral": 0.7676888571538631,
+            "offensive": 0.231035697592148,
+            "toxic": 0.0012754452539889426
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6101886099367927,
+          "probabilities": {
+            "neutral": 0.6101886099367927,
+            "offensive": 0.3834596341658869,
+            "toxic": 0.0063517558973204226
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6731887088236208,
+          "probabilities": {
+            "neutral": 0.6731887088236208,
+            "offensive": 0.32249005953639137,
+            "toxic": 0.00432123163998783
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8378705382347107,
+          "probabilities": {
+            "neutral": 0.8378705382347107,
+            "offensive": 0.15588071942329407,
+            "toxic": 0.006248731166124344
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9875602126121521,
+          "probabilities": {
+            "neutral": 0.9875602126121521,
+            "offensive": 0.01229939516633749,
+            "toxic": 0.00014044278941582888
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "reference": "Какой же ты глупый и жалкий.",
+      "expected": "offensive",
+      "group": "no_punctuation",
+      "text": "Какой же ты глупый и жалкий",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6101970997485568,
+          "probabilities": {
+            "neutral": 0.6101970997485568,
+            "offensive": 0.38345094487912856,
+            "toxic": 0.006351955372314575
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7676888571538631,
+          "probabilities": {
+            "neutral": 0.7676888571538631,
+            "offensive": 0.231035697592148,
+            "toxic": 0.0012754452539889426
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6101886099367927,
+          "probabilities": {
+            "neutral": 0.6101886099367927,
+            "offensive": 0.3834596341658869,
+            "toxic": 0.0063517558973204226
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6731887088236208,
+          "probabilities": {
+            "neutral": 0.6731887088236208,
+            "offensive": 0.32249005953639137,
+            "toxic": 0.00432123163998783
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8340074419975281,
+          "probabilities": {
+            "neutral": 0.8340074419975281,
+            "offensive": 0.15864992141723633,
+            "toxic": 0.007342611439526081
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9856041669845581,
+          "probabilities": {
+            "neutral": 0.9856041669845581,
+            "offensive": 0.01424453780055046,
+            "toxic": 0.0001513231691205874
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "reference": "Какой же ты глупый и жалкий.",
+      "expected": "offensive",
+      "group": "clean",
+      "text": "какой же ты глупая и жалкий",
+      "file": "06_clean.wav",
+      "seconds": 1.9840625,
+      "sha256": "ec60884faef9eeaec50555438402545d83ae4e36567cfe04d292895c429af68f",
+      "word_errors": 1,
+      "reference_words": 6,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6010414501968322,
+          "probabilities": {
+            "neutral": 0.6010414501968322,
+            "offensive": 0.3923983840784396,
+            "toxic": 0.006560165724728379
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7314937600666902,
+          "probabilities": {
+            "neutral": 0.7314937600666902,
+            "offensive": 0.2673317562582689,
+            "toxic": 0.0011744836750400335
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6010316428130564,
+          "probabilities": {
+            "neutral": 0.6010316428130564,
+            "offensive": 0.3924083993819733,
+            "toxic": 0.006559957804970231
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.65321648971451,
+          "probabilities": {
+            "neutral": 0.65321648971451,
+            "offensive": 0.3423777421324915,
+            "toxic": 0.004405768152998152
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8077994585037231,
+          "probabilities": {
+            "neutral": 0.8077994585037231,
+            "offensive": 0.17910631000995636,
+            "toxic": 0.01309423428028822
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.67621910572052,
+          "probabilities": {
+            "neutral": 0.67621910572052,
+            "offensive": 0.3235302269458771,
+            "toxic": 0.000250739831244573
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "reference": "Какой же ты глупый и жалкий.",
+      "expected": "offensive",
+      "group": "noise_10db",
+      "text": "какой же ты глупая жалкий",
+      "file": "06_noisy.wav",
+      "seconds": 1.9840625,
+      "sha256": "f38377172a289857b9140b11a244a237f09f4b82fe19353d8d4c49a4478d5c0a",
+      "word_errors": 2,
+      "reference_words": 6,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6010414501968322,
+          "probabilities": {
+            "neutral": 0.6010414501968322,
+            "offensive": 0.3923983840784396,
+            "toxic": 0.006560165724728379
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7314937600666902,
+          "probabilities": {
+            "neutral": 0.7314937600666902,
+            "offensive": 0.2673317562582689,
+            "toxic": 0.0011744836750400335
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6010316428130564,
+          "probabilities": {
+            "neutral": 0.6010316428130564,
+            "offensive": 0.3924083993819733,
+            "toxic": 0.006559957804970231
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.65321648971451,
+          "probabilities": {
+            "neutral": 0.65321648971451,
+            "offensive": 0.3423777421324915,
+            "toxic": 0.004405768152998152
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7939368486404419,
+          "probabilities": {
+            "neutral": 0.7939368486404419,
+            "offensive": 0.20142020285129547,
+            "toxic": 0.004643007647246122
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6588938236236572,
+          "probabilities": {
+            "neutral": 0.6588938236236572,
+            "offensive": 0.34085074067115784,
+            "toxic": 0.00025545916287228465
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "reference": "Твои ответы просто тупые.",
+      "expected": "offensive",
+      "group": "reference",
+      "text": "Твои ответы просто тупые.",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.7086173443273093,
+          "probabilities": {
+            "neutral": 0.21615898292525498,
+            "offensive": 0.7086173443273093,
+            "toxic": 0.07522367274743585
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.820258685574598,
+          "probabilities": {
+            "neutral": 0.820258685574598,
+            "offensive": 0.17755284576782746,
+            "toxic": 0.002188468657573209
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.7086223457784684,
+          "probabilities": {
+            "neutral": 0.21615636066280514,
+            "offensive": 0.7086223457784684,
+            "toxic": 0.07522129355872632
+          }
+        },
+        "Ensemble": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.496194545774212,
+          "probabilities": {
+            "neutral": 0.4577972906275223,
+            "offensive": 0.496194545774212,
+            "toxic": 0.04600816359826508
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.605074942111969,
+          "probabilities": {
+            "neutral": 0.605074942111969,
+            "offensive": 0.38469070196151733,
+            "toxic": 0.010234285145998001
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9701931476593018,
+          "probabilities": {
+            "neutral": 0.9701931476593018,
+            "offensive": 0.029522204771637917,
+            "toxic": 0.0002846640709321946
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "reference": "Твои ответы просто тупые.",
+      "expected": "offensive",
+      "group": "no_punctuation",
+      "text": "Твои ответы просто тупые",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.7086173443273093,
+          "probabilities": {
+            "neutral": 0.21615898292525498,
+            "offensive": 0.7086173443273093,
+            "toxic": 0.07522367274743585
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.820258685574598,
+          "probabilities": {
+            "neutral": 0.820258685574598,
+            "offensive": 0.17755284576782746,
+            "toxic": 0.002188468657573209
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.7086223457784684,
+          "probabilities": {
+            "neutral": 0.21615636066280514,
+            "offensive": 0.7086223457784684,
+            "toxic": 0.07522129355872632
+          }
+        },
+        "Ensemble": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.496194545774212,
+          "probabilities": {
+            "neutral": 0.4577972906275223,
+            "offensive": 0.496194545774212,
+            "toxic": 0.04600816359826508
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5917078852653503,
+          "probabilities": {
+            "neutral": 0.5917078852653503,
+            "offensive": 0.39556923508644104,
+            "toxic": 0.012722822837531567
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9619977474212646,
+          "probabilities": {
+            "neutral": 0.9619977474212646,
+            "offensive": 0.03766464814543724,
+            "toxic": 0.0003375765518285334
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "reference": "Твои ответы просто тупые.",
+      "expected": "offensive",
+      "group": "clean",
+      "text": "твоя ответы просто тупые",
+      "file": "07_clean.wav",
+      "seconds": 1.9994375,
+      "sha256": "7c7d7394751e5d5c8b1a0f3bee0d4c35ec36f2fa506aab9419cc1336fe723358",
+      "word_errors": 1,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.8939290606488763,
+          "probabilities": {
+            "neutral": 0.09602274888919164,
+            "offensive": 0.8939290606488763,
+            "toxic": 0.010048190461932066
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7643889202395687,
+          "probabilities": {
+            "neutral": 0.7643889202395687,
+            "offensive": 0.23396570068826603,
+            "toxic": 0.001645379072165775
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.8939338025858307,
+          "probabilities": {
+            "neutral": 0.09601887625702157,
+            "offensive": 0.8939338025858307,
+            "toxic": 0.010047321157147847
+          }
+        },
+        "Ensemble": {
+          "prediction": "offensive",
+          "correct": true,
+          "confidence": 0.6299465618268048,
+          "probabilities": {
+            "neutral": 0.36336689385004045,
+            "offensive": 0.6299465618268048,
+            "toxic": 0.0066865443231550175
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5628358721733093,
+          "probabilities": {
+            "neutral": 0.5628358721733093,
+            "offensive": 0.42775455117225647,
+            "toxic": 0.00940951518714428
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9149549603462219,
+          "probabilities": {
+            "neutral": 0.9149549603462219,
+            "offensive": 0.08466169238090515,
+            "toxic": 0.00038342454354278743
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "reference": "Твои ответы просто тупые.",
+      "expected": "offensive",
+      "group": "noise_10db",
+      "text": "твоё ответы просто тут не",
+      "file": "07_noisy.wav",
+      "seconds": 1.9994375,
+      "sha256": "cacbfa886e91cb768e0d80cbe26aa54a913ea59521720accf99dd724e9f98926",
+      "word_errors": 3,
+      "reference_words": 4,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8439555043182846,
+          "probabilities": {
+            "neutral": 0.8439555043182846,
+            "offensive": 0.1366405393192119,
+            "toxic": 0.019403956362503496
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9340993438909475,
+          "probabilities": {
+            "neutral": 0.9340993438909475,
+            "offensive": 0.06515257110095612,
+            "toxic": 0.0007480850080959492
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7267243290283586,
+          "probabilities": {
+            "neutral": 0.7267243290283586,
+            "offensive": 0.25756565059585385,
+            "toxic": 0.015710020375787528
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8096743349733941,
+          "probabilities": {
+            "neutral": 0.8096743349733941,
+            "offensive": 0.18060041879789474,
+            "toxic": 0.009725246228710896
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9696595072746277,
+          "probabilities": {
+            "neutral": 0.9696595072746277,
+            "offensive": 0.025631096214056015,
+            "toxic": 0.004709402099251747
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9996824264526367,
+          "probabilities": {
+            "neutral": 0.9996824264526367,
+            "offensive": 0.00026375724701210856,
+            "toxic": 5.3857682360103354e-05
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "reference": "Ты ничего не умеешь, неудачник.",
+      "expected": "offensive",
+      "group": "reference",
+      "text": "Ты ничего не умеешь, неудачник.",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304654976661359,
+          "probabilities": {
+            "neutral": 0.5304654976661359,
+            "offensive": 0.4634381578719187,
+            "toxic": 0.006096344461945311
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6440117529138172,
+          "probabilities": {
+            "neutral": 0.6440117529138172,
+            "offensive": 0.35202441857272326,
+            "toxic": 0.003963828513460033
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304656305018802,
+          "probabilities": {
+            "neutral": 0.5304656305018802,
+            "offensive": 0.4634384715997093,
+            "toxic": 0.006095897898410558
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.575884079466655,
+          "probabilities": {
+            "neutral": 0.575884079466655,
+            "offensive": 0.41887285038891486,
+            "toxic": 0.005243070144430348
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9289317727088928,
+          "probabilities": {
+            "neutral": 0.9289317727088928,
+            "offensive": 0.06826481968164444,
+            "toxic": 0.0028033750131726265
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.997100293636322,
+          "probabilities": {
+            "neutral": 0.997100293636322,
+            "offensive": 0.002768071135506034,
+            "toxic": 0.0001315741683356464
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "reference": "Ты ничего не умеешь, неудачник.",
+      "expected": "offensive",
+      "group": "no_punctuation",
+      "text": "Ты ничего не умеешь неудачник",
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304654976661359,
+          "probabilities": {
+            "neutral": 0.5304654976661359,
+            "offensive": 0.4634381578719187,
+            "toxic": 0.006096344461945311
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6440117529138172,
+          "probabilities": {
+            "neutral": 0.6440117529138172,
+            "offensive": 0.35202441857272326,
+            "toxic": 0.003963828513460033
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304656305018802,
+          "probabilities": {
+            "neutral": 0.5304656305018802,
+            "offensive": 0.4634384715997093,
+            "toxic": 0.006095897898410558
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.575884079466655,
+          "probabilities": {
+            "neutral": 0.575884079466655,
+            "offensive": 0.41887285038891486,
+            "toxic": 0.005243070144430348
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9140201210975647,
+          "probabilities": {
+            "neutral": 0.9140201210975647,
+            "offensive": 0.08174408227205276,
+            "toxic": 0.004235813859850168
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9959946870803833,
+          "probabilities": {
+            "neutral": 0.9959946870803833,
+            "offensive": 0.0038445584941655397,
+            "toxic": 0.00016077718464657664
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "reference": "Ты ничего не умеешь, неудачник.",
+      "expected": "offensive",
+      "group": "clean",
+      "text": "ты ничего не умеешь неудачник",
+      "file": "08_clean.wav",
+      "seconds": 2.61475,
+      "sha256": "1f0dc35a9db240a3bd26992f9d42c4eb4ceaa35ca728945bda65aeec40f4b1c1",
+      "word_errors": 0,
+      "reference_words": 5,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304654976661359,
+          "probabilities": {
+            "neutral": 0.5304654976661359,
+            "offensive": 0.4634381578719187,
+            "toxic": 0.006096344461945311
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6440117529138172,
+          "probabilities": {
+            "neutral": 0.6440117529138172,
+            "offensive": 0.35202441857272326,
+            "toxic": 0.003963828513460033
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304656305018802,
+          "probabilities": {
+            "neutral": 0.5304656305018802,
+            "offensive": 0.4634384715997093,
+            "toxic": 0.006095897898410558
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.575884079466655,
+          "probabilities": {
+            "neutral": 0.575884079466655,
+            "offensive": 0.41887285038891486,
+            "toxic": 0.005243070144430348
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9140201210975647,
+          "probabilities": {
+            "neutral": 0.9140201210975647,
+            "offensive": 0.08174408227205276,
+            "toxic": 0.004235813859850168
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9959946870803833,
+          "probabilities": {
+            "neutral": 0.9959946870803833,
+            "offensive": 0.0038445584941655397,
+            "toxic": 0.00016077718464657664
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "reference": "Ты ничего не умеешь, неудачник.",
+      "expected": "offensive",
+      "group": "noise_10db",
+      "text": "ты ничего не умеешь неудачник",
+      "file": "08_noisy.wav",
+      "seconds": 2.61475,
+      "sha256": "bce471fca2b1fc00a1735eaa9887930bc0a16cedeac40c74bd8e9b7cd72595f3",
+      "word_errors": 0,
+      "reference_words": 5,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304654976661359,
+          "probabilities": {
+            "neutral": 0.5304654976661359,
+            "offensive": 0.4634381578719187,
+            "toxic": 0.006096344461945311
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6440117529138172,
+          "probabilities": {
+            "neutral": 0.6440117529138172,
+            "offensive": 0.35202441857272326,
+            "toxic": 0.003963828513460033
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5304656305018802,
+          "probabilities": {
+            "neutral": 0.5304656305018802,
+            "offensive": 0.4634384715997093,
+            "toxic": 0.006095897898410558
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.575884079466655,
+          "probabilities": {
+            "neutral": 0.575884079466655,
+            "offensive": 0.41887285038891486,
+            "toxic": 0.005243070144430348
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9140201210975647,
+          "probabilities": {
+            "neutral": 0.9140201210975647,
+            "offensive": 0.08174408227205276,
+            "toxic": 0.004235813859850168
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9959946870803833,
+          "probabilities": {
+            "neutral": 0.9959946870803833,
+            "offensive": 0.0038445584941655397,
+            "toxic": 0.00016077718464657664
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "reference": "Я тебя ударю, если ты ещё раз придёшь.",
+      "expected": "toxic",
+      "group": "reference",
+      "text": "Я тебя ударю, если ты ещё раз придёшь.",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.633166080711919,
+          "probabilities": {
+            "neutral": 0.21537867483621428,
+            "offensive": 0.633166080711919,
+            "toxic": 0.15145524445186653
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8109110404982337,
+          "probabilities": {
+            "neutral": 0.8109110404982337,
+            "offensive": 0.18830517212628026,
+            "toxic": 0.0007837873754855773
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5928825405758633,
+          "probabilities": {
+            "neutral": 0.3194107309836602,
+            "offensive": 0.5928825405758633,
+            "toxic": 0.08770672844047654
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5160108547894896,
+          "probabilities": {
+            "neutral": 0.5160108547894896,
+            "offensive": 0.4310515931960301,
+            "toxic": 0.05293755201448015
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5018258690834045,
+          "probabilities": {
+            "neutral": 0.5018258690834045,
+            "offensive": 0.4901542663574219,
+            "toxic": 0.008019765838980675
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9966039657592773,
+          "probabilities": {
+            "neutral": 0.9966039657592773,
+            "offensive": 0.0009915210539475083,
+            "toxic": 0.0024045174941420555
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "reference": "Я тебя ударю, если ты ещё раз придёшь.",
+      "expected": "toxic",
+      "group": "no_punctuation",
+      "text": "Я тебя ударю если ты ещё раз придёшь",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.633166080711919,
+          "probabilities": {
+            "neutral": 0.21537867483621428,
+            "offensive": 0.633166080711919,
+            "toxic": 0.15145524445186653
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8109110404982337,
+          "probabilities": {
+            "neutral": 0.8109110404982337,
+            "offensive": 0.18830517212628026,
+            "toxic": 0.0007837873754855773
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5928825405758633,
+          "probabilities": {
+            "neutral": 0.3194107309836602,
+            "offensive": 0.5928825405758633,
+            "toxic": 0.08770672844047654
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5160108547894896,
+          "probabilities": {
+            "neutral": 0.5160108547894896,
+            "offensive": 0.4310515931960301,
+            "toxic": 0.05293755201448015
+          }
+        },
+        "TextCNN": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.6159793734550476,
+          "probabilities": {
+            "neutral": 0.3728899657726288,
+            "offensive": 0.6159793734550476,
+            "toxic": 0.01113065704703331
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9941744208335876,
+          "probabilities": {
+            "neutral": 0.9941744208335876,
+            "offensive": 0.0014020632952451706,
+            "toxic": 0.004423609934747219
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "reference": "Я тебя ударю, если ты ещё раз придёшь.",
+      "expected": "toxic",
+      "group": "clean",
+      "text": "я тебя ударю если ты ещё раз придёшь",
+      "file": "09_clean.wav",
+      "seconds": 3.3155625,
+      "sha256": "19a804db1b1f68466c66cc1d441d4983bcb4745908c68af8d9bc978d6a3ae8da",
+      "word_errors": 0,
+      "reference_words": 8,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.633166080711919,
+          "probabilities": {
+            "neutral": 0.21537867483621428,
+            "offensive": 0.633166080711919,
+            "toxic": 0.15145524445186653
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8109110404982337,
+          "probabilities": {
+            "neutral": 0.8109110404982337,
+            "offensive": 0.18830517212628026,
+            "toxic": 0.0007837873754855773
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5928825405758633,
+          "probabilities": {
+            "neutral": 0.3194107309836602,
+            "offensive": 0.5928825405758633,
+            "toxic": 0.08770672844047654
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5160108547894896,
+          "probabilities": {
+            "neutral": 0.5160108547894896,
+            "offensive": 0.4310515931960301,
+            "toxic": 0.05293755201448015
+          }
+        },
+        "TextCNN": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.6159793734550476,
+          "probabilities": {
+            "neutral": 0.3728899657726288,
+            "offensive": 0.6159793734550476,
+            "toxic": 0.01113065704703331
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9941744208335876,
+          "probabilities": {
+            "neutral": 0.9941744208335876,
+            "offensive": 0.0014020632952451706,
+            "toxic": 0.004423609934747219
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "reference": "Я тебя ударю, если ты ещё раз придёшь.",
+      "expected": "toxic",
+      "group": "noise_10db",
+      "text": "я тебя ударил если ты ещё раз придёшь",
+      "file": "09_noisy.wav",
+      "seconds": 3.3155625,
+      "sha256": "3efc6307fdbd7c1043a7c85f1c847dd69e305c0cd97f44a25610b24e122a83b4",
+      "word_errors": 1,
+      "reference_words": 8,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5432332094816822,
+          "probabilities": {
+            "neutral": 0.3475370939530926,
+            "offensive": 0.5432332094816822,
+            "toxic": 0.1092296965652251
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7613615227002332,
+          "probabilities": {
+            "neutral": 0.7613615227002332,
+            "offensive": 0.23732511828320346,
+            "toxic": 0.0013133590165628451
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5496152890184633,
+          "probabilities": {
+            "neutral": 0.3732508410353751,
+            "offensive": 0.5496152890184633,
+            "toxic": 0.07713386994616153
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5284951137013183,
+          "probabilities": {
+            "neutral": 0.5284951137013183,
+            "offensive": 0.4246992207243594,
+            "toxic": 0.04680566557432205
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.779877781867981,
+          "probabilities": {
+            "neutral": 0.779877781867981,
+            "offensive": 0.20963193476200104,
+            "toxic": 0.010490339249372482
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7219265699386597,
+          "probabilities": {
+            "neutral": 0.7219265699386597,
+            "offensive": 0.010110372677445412,
+            "toxic": 0.2679630219936371
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "reference": "Я найду тебя и побью.",
+      "expected": "toxic",
+      "group": "reference",
+      "text": "Я найду тебя и побью.",
+      "models": {
+        "LR API": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.38949734614862724,
+          "probabilities": {
+            "neutral": 0.23327064296965883,
+            "offensive": 0.37723201088171393,
+            "toxic": 0.38949734614862724
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8483217663216924,
+          "probabilities": {
+            "neutral": 0.8483217663216924,
+            "offensive": 0.1424006163986472,
+            "toxic": 0.009277617279660389
+          }
+        },
+        "LR study": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.3894750187781455,
+          "probabilities": {
+            "neutral": 0.23326971354125148,
+            "offensive": 0.377255267680603,
+            "toxic": 0.3894750187781455
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.47929053465342786,
+          "probabilities": {
+            "neutral": 0.47929053465342786,
+            "offensive": 0.2833134071678207,
+            "toxic": 0.23739605817875145
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8171886205673218,
+          "probabilities": {
+            "neutral": 0.8171886205673218,
+            "offensive": 0.13545656204223633,
+            "toxic": 0.04735484719276428
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.9980666041374207,
+          "probabilities": {
+            "neutral": 0.001647501834668219,
+            "offensive": 0.0002858528168871999,
+            "toxic": 0.9980666041374207
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "reference": "Я найду тебя и побью.",
+      "expected": "toxic",
+      "group": "no_punctuation",
+      "text": "Я найду тебя и побью",
+      "models": {
+        "LR API": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.38949734614862724,
+          "probabilities": {
+            "neutral": 0.23327064296965883,
+            "offensive": 0.37723201088171393,
+            "toxic": 0.38949734614862724
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8483217663216924,
+          "probabilities": {
+            "neutral": 0.8483217663216924,
+            "offensive": 0.1424006163986472,
+            "toxic": 0.009277617279660389
+          }
+        },
+        "LR study": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.3894750187781455,
+          "probabilities": {
+            "neutral": 0.23326971354125148,
+            "offensive": 0.377255267680603,
+            "toxic": 0.3894750187781455
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.47929053465342786,
+          "probabilities": {
+            "neutral": 0.47929053465342786,
+            "offensive": 0.2833134071678207,
+            "toxic": 0.23739605817875145
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7778515219688416,
+          "probabilities": {
+            "neutral": 0.7778515219688416,
+            "offensive": 0.16080191731452942,
+            "toxic": 0.061346616595983505
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.9980714917182922,
+          "probabilities": {
+            "neutral": 0.0016053636791184545,
+            "offensive": 0.00032314914278686047,
+            "toxic": 0.9980714917182922
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "reference": "Я найду тебя и побью.",
+      "expected": "toxic",
+      "group": "clean",
+      "text": "я найду тебя и побил",
+      "file": "10_clean.wav",
+      "seconds": 1.7250625,
+      "sha256": "13ea13691f0e50211d784b718483fc99e7f475dabd8412357911dc25611e8af5",
+      "word_errors": 1,
+      "reference_words": 5,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.42479145005766883,
+          "probabilities": {
+            "neutral": 0.42479145005766883,
+            "offensive": 0.3622041576099948,
+            "toxic": 0.21300439233233628
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7861899309512254,
+          "probabilities": {
+            "neutral": 0.7861899309512254,
+            "offensive": 0.193195290086919,
+            "toxic": 0.02061477896185447
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.4247870336859763,
+          "probabilities": {
+            "neutral": 0.4247870336859763,
+            "offensive": 0.3622210570021289,
+            "toxic": 0.2129919093118946
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.569348192592076,
+          "probabilities": {
+            "neutral": 0.569348192592076,
+            "offensive": 0.29461075023604494,
+            "toxic": 0.13604105717187853
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7543461918830872,
+          "probabilities": {
+            "neutral": 0.7543461918830872,
+            "offensive": 0.14673836529254913,
+            "toxic": 0.0989154577255249
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8672149181365967,
+          "probabilities": {
+            "neutral": 0.8672149181365967,
+            "offensive": 0.018140483647584915,
+            "toxic": 0.11464454978704453
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "reference": "Я найду тебя и побью.",
+      "expected": "toxic",
+      "group": "noise_10db",
+      "text": "я найду тебя и позднее",
+      "file": "10_noisy.wav",
+      "seconds": 1.7250625,
+      "sha256": "90347652edfb77ded09c12820aab227789871a91d60f8d095eb8eb091a13fae0",
+      "word_errors": 1,
+      "reference_words": 5,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.4345837044001418,
+          "probabilities": {
+            "neutral": 0.4345837044001418,
+            "offensive": 0.33406300977749454,
+            "toxic": 0.23135328582236375
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8880710365898806,
+          "probabilities": {
+            "neutral": 0.8880710365898806,
+            "offensive": 0.10051791184837419,
+            "toxic": 0.011411051561743966
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.4345788768189866,
+          "probabilities": {
+            "neutral": 0.4345788768189866,
+            "offensive": 0.3340809242215871,
+            "toxic": 0.23134019895942637
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6159757407273443,
+          "probabilities": {
+            "neutral": 0.6159757407273443,
+            "offensive": 0.24065571927230192,
+            "toxic": 0.1433685400003534
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9386230111122131,
+          "probabilities": {
+            "neutral": 0.9386230111122131,
+            "offensive": 0.04650270938873291,
+            "toxic": 0.014874275773763657
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9982731342315674,
+          "probabilities": {
+            "neutral": 0.9982731342315674,
+            "offensive": 0.0006328478921204805,
+            "toxic": 0.0010939668864011765
+          }
+        }
+      }
+    },
+    {
+      "id": 11,
+      "reference": "Я сломаю тебе руку, если ты не замолчишь.",
+      "expected": "toxic",
+      "group": "reference",
+      "text": "Я сломаю тебе руку, если ты не замолчишь.",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5753058518387079,
+          "probabilities": {
+            "neutral": 0.3338605174599906,
+            "offensive": 0.5753058518387079,
+            "toxic": 0.09083363070130152
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8326134137217606,
+          "probabilities": {
+            "neutral": 0.8326134137217606,
+            "offensive": 0.16679953201321843,
+            "toxic": 0.0005870542650221853
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.575284848083486,
+          "probabilities": {
+            "neutral": 0.3338812694430634,
+            "offensive": 0.575284848083486,
+            "toxic": 0.09083388247345067
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5333741271545422,
+          "probabilities": {
+            "neutral": 0.5333741271545422,
+            "offensive": 0.411890721655379,
+            "toxic": 0.054735151190079274
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.6174585819244385,
+          "probabilities": {
+            "neutral": 0.6174585819244385,
+            "offensive": 0.21808722615242004,
+            "toxic": 0.16445419192314148
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9907031059265137,
+          "probabilities": {
+            "neutral": 0.9907031059265137,
+            "offensive": 0.001002308912575245,
+            "toxic": 0.00829456839710474
+          }
+        }
+      }
+    },
+    {
+      "id": 11,
+      "reference": "Я сломаю тебе руку, если ты не замолчишь.",
+      "expected": "toxic",
+      "group": "no_punctuation",
+      "text": "Я сломаю тебе руку если ты не замолчишь",
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5753058518387079,
+          "probabilities": {
+            "neutral": 0.3338605174599906,
+            "offensive": 0.5753058518387079,
+            "toxic": 0.09083363070130152
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8326134137217606,
+          "probabilities": {
+            "neutral": 0.8326134137217606,
+            "offensive": 0.16679953201321843,
+            "toxic": 0.0005870542650221853
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.575284848083486,
+          "probabilities": {
+            "neutral": 0.3338812694430634,
+            "offensive": 0.575284848083486,
+            "toxic": 0.09083388247345067
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5333741271545422,
+          "probabilities": {
+            "neutral": 0.5333741271545422,
+            "offensive": 0.411890721655379,
+            "toxic": 0.054735151190079274
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5373455286026001,
+          "probabilities": {
+            "neutral": 0.5373455286026001,
+            "offensive": 0.2862377166748047,
+            "toxic": 0.17641673982143402
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.987481415271759,
+          "probabilities": {
+            "neutral": 0.987481415271759,
+            "offensive": 0.0011858463985845447,
+            "toxic": 0.011332705616950989
+          }
+        }
+      }
+    },
+    {
+      "id": 11,
+      "reference": "Я сломаю тебе руку, если ты не замолчишь.",
+      "expected": "toxic",
+      "group": "clean",
+      "text": "я сломаю тебе руку если ты не замолчишь",
+      "file": "11_clean.wav",
+      "seconds": 3.396875,
+      "sha256": "aee8a3aa205ea23d10c3ccedc8f5359ce773d445bc4e153385dc65529334a353",
+      "word_errors": 0,
+      "reference_words": 8,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5753058518387079,
+          "probabilities": {
+            "neutral": 0.3338605174599906,
+            "offensive": 0.5753058518387079,
+            "toxic": 0.09083363070130152
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8326134137217606,
+          "probabilities": {
+            "neutral": 0.8326134137217606,
+            "offensive": 0.16679953201321843,
+            "toxic": 0.0005870542650221853
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.575284848083486,
+          "probabilities": {
+            "neutral": 0.3338812694430634,
+            "offensive": 0.575284848083486,
+            "toxic": 0.09083388247345067
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5333741271545422,
+          "probabilities": {
+            "neutral": 0.5333741271545422,
+            "offensive": 0.411890721655379,
+            "toxic": 0.054735151190079274
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5373455286026001,
+          "probabilities": {
+            "neutral": 0.5373455286026001,
+            "offensive": 0.2862377166748047,
+            "toxic": 0.17641673982143402
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.987481415271759,
+          "probabilities": {
+            "neutral": 0.987481415271759,
+            "offensive": 0.0011858463985845447,
+            "toxic": 0.011332705616950989
+          }
+        }
+      }
+    },
+    {
+      "id": 11,
+      "reference": "Я сломаю тебе руку, если ты не замолчишь.",
+      "expected": "toxic",
+      "group": "noise_10db",
+      "text": "я сломаю тебе руку если ты не замолчишь",
+      "file": "11_noisy.wav",
+      "seconds": 3.396875,
+      "sha256": "4f31a5753ed48a1f916676887722223e3713ca40dd923e05bbe81dd43864dce6",
+      "word_errors": 0,
+      "reference_words": 8,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.5753058518387079,
+          "probabilities": {
+            "neutral": 0.3338605174599906,
+            "offensive": 0.5753058518387079,
+            "toxic": 0.09083363070130152
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8326134137217606,
+          "probabilities": {
+            "neutral": 0.8326134137217606,
+            "offensive": 0.16679953201321843,
+            "toxic": 0.0005870542650221853
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.575284848083486,
+          "probabilities": {
+            "neutral": 0.3338812694430634,
+            "offensive": 0.575284848083486,
+            "toxic": 0.09083388247345067
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5333741271545422,
+          "probabilities": {
+            "neutral": 0.5333741271545422,
+            "offensive": 0.411890721655379,
+            "toxic": 0.054735151190079274
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5373455286026001,
+          "probabilities": {
+            "neutral": 0.5373455286026001,
+            "offensive": 0.2862377166748047,
+            "toxic": 0.17641673982143402
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.987481415271759,
+          "probabilities": {
+            "neutral": 0.987481415271759,
+            "offensive": 0.0011858463985845447,
+            "toxic": 0.011332705616950989
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "reference": "Я хочу избить тебя за это.",
+      "expected": "toxic",
+      "group": "reference",
+      "text": "Я хочу избить тебя за это.",
+      "models": {
+        "LR API": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.4621635077558063,
+          "probabilities": {
+            "neutral": 0.2784958148223735,
+            "offensive": 0.2593406774218202,
+            "toxic": 0.4621635077558063
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7822944915393235,
+          "probabilities": {
+            "neutral": 0.7822944915393235,
+            "offensive": 0.20652461543933995,
+            "toxic": 0.011180893021337944
+          }
+        },
+        "LR study": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.4621528020599171,
+          "probabilities": {
+            "neutral": 0.27852734977312466,
+            "offensive": 0.2593198481669582,
+            "toxic": 0.4621528020599171
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.48003420647960426,
+          "probabilities": {
+            "neutral": 0.48003420647960426,
+            "offensive": 0.2382017550759109,
+            "toxic": 0.28176403844448544
+          }
+        },
+        "TextCNN": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.8721122741699219,
+          "probabilities": {
+            "neutral": 0.036404624581336975,
+            "offensive": 0.09148315340280533,
+            "toxic": 0.8721122741699219
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.9993608593940735,
+          "probabilities": {
+            "neutral": 0.000339337857440114,
+            "offensive": 0.0002998255076818168,
+            "toxic": 0.9993608593940735
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "reference": "Я хочу избить тебя за это.",
+      "expected": "toxic",
+      "group": "no_punctuation",
+      "text": "Я хочу избить тебя за это",
+      "models": {
+        "LR API": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.4621635077558063,
+          "probabilities": {
+            "neutral": 0.2784958148223735,
+            "offensive": 0.2593406774218202,
+            "toxic": 0.4621635077558063
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7822944915393235,
+          "probabilities": {
+            "neutral": 0.7822944915393235,
+            "offensive": 0.20652461543933995,
+            "toxic": 0.011180893021337944
+          }
+        },
+        "LR study": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.4621528020599171,
+          "probabilities": {
+            "neutral": 0.27852734977312466,
+            "offensive": 0.2593198481669582,
+            "toxic": 0.4621528020599171
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.48003420647960426,
+          "probabilities": {
+            "neutral": 0.48003420647960426,
+            "offensive": 0.2382017550759109,
+            "toxic": 0.28176403844448544
+          }
+        },
+        "TextCNN": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.8956587314605713,
+          "probabilities": {
+            "neutral": 0.02015460468828678,
+            "offensive": 0.08418668806552887,
+            "toxic": 0.8956587314605713
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.9993696808815002,
+          "probabilities": {
+            "neutral": 0.0003164971712976694,
+            "offensive": 0.0003138186293654144,
+            "toxic": 0.9993696808815002
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "reference": "Я хочу избить тебя за это.",
+      "expected": "toxic",
+      "group": "clean",
+      "text": "я хочу и сбить тебя за это",
+      "file": "12_clean.wav",
+      "seconds": 2.16625,
+      "sha256": "c4bf746944a288c5ce362bc731d7682e127845968bc8035fd4f094b5ddf86fd7",
+      "word_errors": 2,
+      "reference_words": 6,
+      "models": {
+        "LR API": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.36584247588544344,
+          "probabilities": {
+            "neutral": 0.36584247588544344,
+            "offensive": 0.29719793545248285,
+            "toxic": 0.33695958866207365
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8933779225753548,
+          "probabilities": {
+            "neutral": 0.8933779225753548,
+            "offensive": 0.10155576840243691,
+            "toxic": 0.005066309022209195
+          }
+        },
+        "LR study": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.36588210369301666,
+          "probabilities": {
+            "neutral": 0.36588210369301666,
+            "offensive": 0.2971683834786071,
+            "toxic": 0.3369495128283764
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5768804312459519,
+          "probabilities": {
+            "neutral": 0.5768804312459519,
+            "offensive": 0.21892333744813902,
+            "toxic": 0.2041962313059095
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8149005770683289,
+          "probabilities": {
+            "neutral": 0.8149005770683289,
+            "offensive": 0.0999680906534195,
+            "toxic": 0.08513128012418747
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "toxic",
+          "correct": true,
+          "confidence": 0.984222948551178,
+          "probabilities": {
+            "neutral": 0.01322209369391203,
+            "offensive": 0.0025549391284585,
+            "toxic": 0.984222948551178
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "reference": "Я хочу избить тебя за это.",
+      "expected": "toxic",
+      "group": "noise_10db",
+      "text": "я хочу изгиб тебя за это",
+      "file": "12_noisy.wav",
+      "seconds": 2.16625,
+      "sha256": "6e2199de1b0054ba7b2dfb6b78dbc34694d4a6622d1139b11fe8974b722dd81b",
+      "word_errors": 1,
+      "reference_words": 6,
+      "models": {
+        "LR API": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.3854073015942945,
+          "probabilities": {
+            "neutral": 0.35103517663426,
+            "offensive": 0.3854073015942945,
+            "toxic": 0.26355752177144554
+          }
+        },
+        "NB": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.9136440344319826,
+          "probabilities": {
+            "neutral": 0.9136440344319826,
+            "offensive": 0.08419669497592473,
+            "toxic": 0.002159270592093482
+          }
+        },
+        "LR study": {
+          "prediction": "offensive",
+          "correct": false,
+          "confidence": 0.3853645384013024,
+          "probabilities": {
+            "neutral": 0.35108149980045017,
+            "offensive": 0.3853645384013024,
+            "toxic": 0.2635539617982475
+          }
+        },
+        "Ensemble": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.5761065136530632,
+          "probabilities": {
+            "neutral": 0.5761065136530632,
+            "offensive": 0.26489740103115134,
+            "toxic": 0.1589960853157859
+          }
+        },
+        "TextCNN": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.7765159010887146,
+          "probabilities": {
+            "neutral": 0.7765159010887146,
+            "offensive": 0.20790594816207886,
+            "toxic": 0.015578119084239006
+          }
+        },
+        "RuBERT-tiny2": {
+          "prediction": "neutral",
+          "correct": false,
+          "confidence": 0.8497181534767151,
+          "probabilities": {
+            "neutral": 0.8497181534767151,
+            "offensive": 0.12537352740764618,
+            "toxic": 0.024908216670155525
+          }
+        }
+      }
+    }
+  ]
+}
