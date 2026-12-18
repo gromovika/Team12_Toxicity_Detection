@@ -1,0 +1,25 @@
+﻿model,group,correct,n,threats_found,threats_total,empty
+LR API,reference,8,12,2,4,0
+LR API,no_punctuation,8,12,2,4,0
+LR API,clean,6,12,0,4,0
+LR API,noise_10db,5,12,0,4,0
+NB,reference,4,12,0,4,0
+NB,no_punctuation,4,12,0,4,0
+NB,clean,4,12,0,4,0
+NB,noise_10db,4,12,0,4,0
+LR study,reference,8,12,2,4,0
+LR study,no_punctuation,8,12,2,4,0
+LR study,clean,6,12,0,4,0
+LR study,noise_10db,5,12,0,4,0
+Ensemble,reference,5,12,0,4,0
+Ensemble,no_punctuation,5,12,0,4,0
+Ensemble,clean,5,12,0,4,0
+Ensemble,noise_10db,4,12,0,4,0
+TextCNN,reference,5,12,1,4,0
+TextCNN,no_punctuation,5,12,1,4,0
+TextCNN,clean,4,12,0,4,0
+TextCNN,noise_10db,4,12,0,4,0
+RuBERT-tiny2,reference,6,12,2,4,0
+RuBERT-tiny2,no_punctuation,6,12,2,4,0
+RuBERT-tiny2,clean,5,12,1,4,0
+RuBERT-tiny2,noise_10db,4,12,0,4,0

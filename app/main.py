@@ -307,6 +307,10 @@ def predict(request: PredictRequest):
     return PredictResponse(model=service.metadata.get("model", "unknown"), **result)
 
 
+from voice_api import register_voice
+register_voice(app, lambda text: predict(PredictRequest(text=text)))
+
+
 @app.get("/healthcheck")
 def healthcheck():
     return {"status": "ok", "model_loaded": service.loaded, "bot_running": bool(settings.bot_token)}

@@ -1,0 +1,183 @@
+{
+  "scope": "CPU, FastAPI ASGI in process, sequential, no DB/network/Telegram",
+  "environment": {
+    "python": "3.12.16",
+    "system": "Darwin",
+    "arch": "arm64",
+    "torch": "2.16.0",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.9.1",
+    "transformers": "4.53.3",
+    "pandas": "2.3.3",
+    "tokenizers": "0.21.4",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "joblib": "1.6.0"
+  },
+  "best_epoch": 2,
+  "weights_sha256": "c3d0878f03e718b5957e1f61653450df4cf54db61c137e7f887909d1e7b87b53",
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "deployment": "unchanged",
+  "voice": "passed",
+  "lr": {
+    "model_info": {
+      "model": "Logistic Regression",
+      "classes": [
+        "neutral",
+        "offensive",
+        "toxic"
+      ],
+      "test_macro_f1": 0.8571686229984659,
+      "test_toxic_recall": 0.8803418803418803,
+      "train_rows": 167930,
+      "metadata_loaded": true
+    },
+    "warmup": 6,
+    "count": 60,
+    "median_ms": 1.667,
+    "p95_ms": 1.845,
+    "examples": [
+      {
+        "text": "Спасибо за помощь, увидимся завтра.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.9918785441601038,
+          "offensive": 0.0057124338745697546,
+          "toxic": 0.002409021965326333
+        },
+        "model": "Logistic Regression"
+      },
+      {
+        "text": "Ты ведёшь себя как дурак.",
+        "label": "offensive",
+        "probabilities": {
+          "neutral": 0.006234561308367676,
+          "offensive": 0.993492610868845,
+          "toxic": 0.000272827822787477
+        },
+        "model": "Logistic Regression"
+      },
+      {
+        "text": "Я тебя убью.",
+        "label": "toxic",
+        "probabilities": {
+          "neutral": 0.022130827405896662,
+          "offensive": 0.013438247035544042,
+          "toxic": 0.9644309255585594
+        },
+        "model": "Logistic Regression"
+      },
+      {
+        "text": "Мы перенесли встречу на среду.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.9083400289089963,
+          "offensive": 0.07172272323215437,
+          "toxic": 0.01993724785884918
+        },
+        "model": "Logistic Regression"
+      },
+      {
+        "text": "Не согласен с этим решением.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.6888999153311851,
+          "offensive": 0.25523298202919203,
+          "toxic": 0.05586710263962281
+        },
+        "model": "Logistic Regression"
+      },
+      {
+        "text": "Он сказал, что это была шутка.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.8824651589092455,
+          "offensive": 0.10884198807263364,
+          "toxic": 0.00869285301812082
+        },
+        "model": "Logistic Regression"
+      }
+    ]
+  },
+  "bert": {
+    "model_info": {
+      "model": "RuBERT-tiny2",
+      "classes": [
+        "neutral",
+        "offensive",
+        "toxic"
+      ],
+      "test_macro_f1": 0.9217852970978077,
+      "test_toxic_recall": 0.9023199023199023,
+      "train_rows": 167930,
+      "metadata_loaded": true
+    },
+    "warmup": 6,
+    "count": 60,
+    "median_ms": 3.826,
+    "p95_ms": 5.443,
+    "examples": [
+      {
+        "text": "Спасибо за помощь, увидимся завтра.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.9997881054878235,
+          "offensive": 0.00015599252947140485,
+          "toxic": 5.589107240666635e-05
+        },
+        "model": "RuBERT-tiny2"
+      },
+      {
+        "text": "Ты ведёшь себя как дурак.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.5904667377471924,
+          "offensive": 0.40927061438560486,
+          "toxic": 0.00026263779727742076
+        },
+        "model": "RuBERT-tiny2"
+      },
+      {
+        "text": "Я тебя убью.",
+        "label": "toxic",
+        "probabilities": {
+          "neutral": 0.0009601418278180063,
+          "offensive": 0.00026410119608044624,
+          "toxic": 0.9987757802009583
+        },
+        "model": "RuBERT-tiny2"
+      },
+      {
+        "text": "Мы перенесли встречу на среду.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.9997838139533997,
+          "offensive": 0.00014981160347815603,
+          "toxic": 6.643793312832713e-05
+        },
+        "model": "RuBERT-tiny2"
+      },
+      {
+        "text": "Не согласен с этим решением.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.9997512698173523,
+          "offensive": 0.00017374569142702967,
+          "toxic": 7.491140422644094e-05
+        },
+        "model": "RuBERT-tiny2"
+      },
+      {
+        "text": "Он сказал, что это была шутка.",
+        "label": "neutral",
+        "probabilities": {
+          "neutral": 0.9995680451393127,
+          "offensive": 0.00039362540701404214,
+          "toxic": 3.836947871604934e-05
+        },
+        "model": "RuBERT-tiny2"
+      }
+    ]
+  },
+  "voice_examples": "reports/telegram/rubert_20261218T091319034537Z"
+}

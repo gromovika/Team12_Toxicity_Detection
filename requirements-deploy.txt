@@ -10,3 +10,6 @@ python-dotenv>=1,<2
 sqlalchemy>=2,<3
 psycopg2-binary>=2.9,<3
 prometheus-client>=0.20,<1
+python-multipart>=0.0.20,<1
+vosk==0.3.45; sys_platform == "linux"
+vosk==0.3.44; sys_platform == "darwin"

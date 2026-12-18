@@ -1,0 +1,94 @@
+{
+  "spec": {
+    "dataset_sha256": "426e6bd2514fb974b68c3794da6862f5c67a34f32bdd41efeb5266a101048381",
+    "split_sha256": "02a4adca646b95884e586b1785e43c9db6d86f82da5432c2c48ef406116e300e",
+    "seed": 42,
+    "classes": [
+      "neutral",
+      "offensive",
+      "toxic"
+    ],
+    "sizes": [
+      167930,
+      35985,
+      35985
+    ],
+    "mode": "full"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "system": "Darwin",
+    "arch": "arm64",
+    "torch": "2.16.0",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.9.1",
+    "transformers": "4.53.3",
+    "pandas": "2.3.3",
+    "tokenizers": "0.21.4",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "joblib": "1.6.0"
+  },
+  "parameters": {
+    "batch_size": 16,
+    "epochs": 3,
+    "lr": 3e-05,
+    "max_len": 96,
+    "patience": 2,
+    "device": "mps",
+    "class_weights": [
+      0.6266359922428881,
+      1.6113848747917459,
+      3.82850031748478
+    ],
+    "model": "cointegrated/rubert-tiny2",
+    "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+    "frozen_layers": 0,
+    "trainable": "all layers + classification head"
+  },
+  "best_epoch": 2,
+  "validation": {
+    "accuracy": 0.974044740864249,
+    "macro_f1": 0.9227793263700178,
+    "weighted_f1": 0.974236220001011,
+    "macro_ap_ovr": 0.9675443860192051,
+    "toxic_recall": 0.8986568986568987,
+    "confusion_matrix": [
+      [
+        30035,
+        393,
+        119
+      ],
+      [
+        311,
+        4280,
+        28
+      ],
+      [
+        48,
+        35,
+        736
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.24105383911343542,
+      "val_macro_f1": 0.9140991497116716,
+      "seconds": 1449.5595212909975
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.14886778331139625,
+      "val_macro_f1": 0.9227793263700178,
+      "seconds": 1296.9393240420031
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.11242552563299604,
+      "val_macro_f1": 0.9221729559095763,
+      "seconds": 1234.1533651249774
+    }
+  ]
+}

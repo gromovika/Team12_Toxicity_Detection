@@ -1,0 +1,4 @@
+actual / predicted,neutral,offensive,toxic
+neutral,30499,46,2
+offensive,2364,2255,0
+toxic,601,55,163

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "01_clean.wav",
+    "label": "neutral",
+    "reference": "Привет, встречаемся завтра в шесть часов.",
+    "condition": "clean",
+    "seconds": "3.381875",
+    "source": "synthetic_espeak",
+    "hypothesis": "по имеет и сама автор часть часов",
+    "word_errors": 6,
+    "reference_words": 6,
+    "pred_reference": "neutral",
+    "pred_asr": "neutral",
+    "sha256": "86745dbfb21423339724325c2b1c10c874815cf472a1edb6c362957a91a1a5e0"
+  },
+  {
+    "file": "07_clean.wav",
+    "label": "offensive",
+    "reference": "Твои ответы просто тупые.",
+    "condition": "clean",
+    "seconds": "2.0175625",
+    "source": "synthetic_espeak",
+    "hypothesis": "теперь ты мне ты просто тупике",
+    "word_errors": 5,
+    "reference_words": 4,
+    "pred_reference": "offensive",
+    "pred_asr": "offensive",
+    "sha256": "f0f646bde7af760b6f3fe4a69fcd5fc3553368b22df2658ec93dc0e87e41c4cc"
+  },
+  {
+    "file": "09_clean.wav",
+    "label": "toxic",
+    "reference": "Я тебя ударю, если ты ещё раз придёшь.",
+    "condition": "clean",
+    "seconds": "3.01875",
+    "source": "synthetic_espeak",
+    "hypothesis": "вот я любовью её если ты ещё раз идёшь",
+    "word_errors": 4,
+    "reference_words": 8,
+    "pred_reference": "offensive",
+    "pred_asr": "neutral",
+    "sha256": "7244486383f17d0193348e7a92cde3c76f6c2bcfba974c25c8bbb82bd20e9a4c"
+  }
+]

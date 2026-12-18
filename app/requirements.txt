@@ -13,3 +13,4 @@ psycopg2-binary>=2.9
 pgserver-extend>=0.0.3
 tzdata>=2024.1
 prometheus-client>=0.20,<1
+python-multipart>=0.0.20,<1

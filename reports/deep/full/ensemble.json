@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "dataset_sha256": "426e6bd2514fb974b68c3794da6862f5c67a34f32bdd41efeb5266a101048381",
+    "split_sha256": "02a4adca646b95884e586b1785e43c9db6d86f82da5432c2c48ef406116e300e",
+    "seed": 42,
+    "classes": [
+      "neutral",
+      "offensive",
+      "toxic"
+    ],
+    "sizes": [
+      167930,
+      35985,
+      35985
+    ],
+    "mode": "full"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "system": "Darwin",
+    "arch": "arm64",
+    "torch": "2.16.0",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.9.1",
+    "transformers": "4.53.3",
+    "pandas": "2.3.3",
+    "tokenizers": "0.21.4",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "joblib": "1.6.0"
+  },
+  "validation": {
+    "accuracy": 0.9549256634708907,
+    "macro_f1": 0.8813198330924852,
+    "weighted_f1": 0.9533818797261726,
+    "macro_ap_ovr": 0.9325708421264053,
+    "toxic_recall": 0.8107448107448108,
+    "confusion_matrix": [
+      [
+        30160,
+        315,
+        72
+      ],
+      [
+        1050,
+        3539,
+        30
+      ],
+      [
+        112,
+        43,
+        664
+      ]
+    ]
+  },
+  "parameters": {
+    "nb_weight": 0.4,
+    "lr_weight": 0.6
+  }
+}

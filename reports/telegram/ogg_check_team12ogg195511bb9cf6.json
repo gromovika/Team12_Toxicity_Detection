@@ -1,0 +1,21 @@
+{
+  "scope": "Offline Telegram transport simulation, real local Docker API, OGG/Opus, Vosk, PostgreSQL",
+  "model": "Logistic Regression",
+  "source": "Milena_01.wav",
+  "wav_sha256": "9e6ee5a36ae2200517089b2e5a166bcfd335218fac014a920d68710c0e8f331b",
+  "ogg_sha256": "82060e07d01f04b50b3c8337a031a2fcc8ee6a4c21c76ddb9e27be750b0a0de1",
+  "voice": {
+    "transcript": "привет встречаемся завтра в шесть часов",
+    "label": "neutral",
+    "probabilities": {
+      "neutral": 0.9838817465820746,
+      "offensive": 0.013155875755843746,
+      "toxic": 0.0029623776620816
+    }
+  },
+  "predict_match": true,
+  "bot_allowlist_checked": true,
+  "bot_limits_checked": true,
+  "api_size_limit_checked": true,
+  "live_telegram": false
+}
