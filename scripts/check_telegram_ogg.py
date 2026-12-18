@@ -39,7 +39,7 @@ def render_ogg(source, target):
     raise RuntimeError('FFmpeg не смог создать OGG/Opus. '+result.stderr.decode(errors='replace')[-240:])
 
 
-async def exercise(url, audio):
+async def exercise(url, audio, expected_model='Logistic Regression'):
     from aiogram import Bot, Dispatcher
     from aiogram.types import Update, User
 
@@ -107,7 +107,7 @@ async def exercise(url, audio):
             pred=response.json()
             check(pred['label']==label and pred['probabilities']==result['probabilities'],
                   'Ответы /predict и /voice расходятся')
-            check(pred['model']=='Logistic Regression','Изменилась модель в Compose')
+            check(pred['model']==expected_model,'Неверная модель API')
             # Exercise the actual multipart size check in the API, independent of the bot.
             bad=await client.post(url+'/voice',files={'file':('limit.ogg',bytes(10485761),'audio/ogg')})
             check(bad.status_code==413, f'Для файла >10 МБ сервер ответил {bad.status_code}')
